@@ -1,5 +1,5 @@
 /**
- * Aeronaves históricas (ya retiradas) del Ejército del Aire.
+ * Aeronaves históricas (ya retiradas) de Ejército del Aire.
  *
  * Se cargan después de aircraft.js y se añaden a aircraftData.
  * Usan badge "historic" y el campo `service` (años en servicio);
