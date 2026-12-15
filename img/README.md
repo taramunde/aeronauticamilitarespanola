@@ -33,3 +33,5 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 ## Créditos de las fotos
 
 <!-- archivo: autor, licencia, enlace -->
+
+- `sm79.webp`: Osprey Publishing Ltd

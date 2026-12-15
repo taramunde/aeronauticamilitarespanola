@@ -44,6 +44,7 @@ aircraftData.push(
     status: "Retirado en los años cincuenta",
     badge: "historic",
     image: "img/sm79.webp",
+    imageCredit: "Osprey Publishing Ltd",
     description: "Trimotor italiano rápido, uno de los mejores bombarderos medios de su generación. Operó desde Mallorca con la Aviación Legionaria durante la Guerra Civil y los ejemplares supervivientes pasaron al Ejército del Aire tras 1939.",
     specsNote: "Datos aproximados del SM.79 de serie.",
     specs: {

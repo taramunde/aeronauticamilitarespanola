@@ -42,6 +42,10 @@ function openModal(id) {
     this.src = placeholderSrc(aircraft.name, 640, 360);
   };
 
+  // Crédito de la foto principal (campo opcional imageCredit)
+  const credit = document.getElementById('modal-img-credit');
+  if (credit) credit.textContent = aircraft.imageCredit ? `Foto: ${aircraft.imageCredit}` : '';
+
   const specsContainer = document.getElementById('modal-specs');
   specsContainer.innerHTML = Object.entries(aircraft.specs || {})
     .map(([key, value]) => `<div><strong>${key}</strong>${value}</div>`)
