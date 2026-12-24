@@ -44,14 +44,16 @@ function createAircraftCard(aircraft) {
   const historic = aircraft.badge === 'historic';
   const fleetText = historic
     ? `<span class="fleet-years">${escHtml(aircraft.service || '')}</span>`
-    : `${aircraft.fleet}${aircraft.onOrder ? `<span class="fleet-order">+${aircraft.onOrder}</span>` : ''}`;
+    : `${aircraft.fleet ?? 's/d'}${aircraft.onOrder ? `<span class="fleet-order">+${aircraft.onOrder}</span>` : ''}`;
+  const BRANCH = { Tierra: 'Ejército de Tierra', Armada: 'Armada' };
+  const branch = BRANCH[aircraft.branch] ? `<span class="branch-chip branch-${aircraft.branch.toLowerCase()}">${BRANCH[aircraft.branch]}</span>` : '';
 
   return `
     <button type="button" class="card ac-card${historic ? ' is-historic' : ''}" data-id="${escHtml(aircraft.id)}">
       <img class="card-img" loading="lazy" src="${escHtml(aircraft.image)}" alt="${escHtml(aircraft.name)}"
            onerror="this.onerror=null; this.src=placeholderSrc(this.alt, 400, 200);">
       <span class="card-body">
-        <span class="role">${escHtml(aircraft.role)}</span>
+        <span class="role">${escHtml(aircraft.role)}</span>${branch}
         <span class="card-title">${escHtml(aircraft.name)}</span>
         <span class="fleet">${fleetText}</span>
         <span class="status">${escHtml(aircraft.status)}</span>

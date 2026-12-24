@@ -45,3 +45,13 @@ Prestaciones numéricas: km/h, km, m y kg.
 ## Publicar en GitHub Pages
 
 Settings → Pages → Deploy from a branch → `main` / `(root)`.
+
+## Fichas ampliadas (plantilla v0.1)
+
+Las fichas del formato ampliado se guardan en `datos/` (MD, CSV y JSON con el mismo contenido) y se pasan a la web con el importador:
+
+```bash
+node tools/importar-fichas.js datos/piloto/Piloto_JSON.json
+```
+
+Eso genera `js/data/aircraft-fichas.js`, que no se edita a mano. Si una ficha ya existe en la web (mismo id), la sustituye y conserva su foto; si no existe, la añade. En `AJUSTES`, dentro del script, se fija el id de la web de cada ficha del índice (AE-xxx) y, si hace falta, su estado.

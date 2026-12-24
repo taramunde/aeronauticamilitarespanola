@@ -1075,3 +1075,74 @@ nav.menu-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ========== FICHA AMPLIADA (plantilla v0.1) ========== */
+.modal-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1.2rem;
+  margin: 0 0 1.2rem;
+  font-size: 0.88rem;
+}
+.modal-facts div { min-width: 0; }
+.modal-facts dt {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.modal-facts dd { margin: 0.1rem 0 0; overflow-wrap: anywhere; }
+
+.modal-facts:empty,
+.variant-note:empty { display: none; }
+.variant-note {
+  border-left: 3px solid var(--accent-gold);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.7rem 0.9rem;
+  margin: 0 0 1.2rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.85rem;
+}
+.variant-note strong {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+.variant-note p { margin: 0; }
+
+.modal-extra:empty { display: none; }
+.modal-extra { margin-top: 1.2rem; display: grid; gap: 0.6rem; }
+.extra-block {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.85rem;
+}
+.extra-block summary { cursor: pointer; font-weight: 500; }
+.extra-block summary span {
+  margin-left: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.extra-block ul, .extra-block ol { margin: 0.6rem 0 0.2rem 1.1rem; padding: 0; display: grid; gap: 0.4rem; }
+.extra-block a { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+
+.branch-chip {
+  display: inline-block;
+  margin: 0.2rem 0 0.3rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+  background: rgba(139, 155, 180, 0.15);
+  color: var(--text-muted);
+}
+.branch-tierra { background: rgba(120, 140, 80, 0.2); color: #b9c98f; }
+.branch-armada { background: rgba(60, 110, 170, 0.22); color: #9fc0e6; }
+
+@media (max-width: 768px) {
+  .modal-facts { grid-template-columns: 1fr; }
+}

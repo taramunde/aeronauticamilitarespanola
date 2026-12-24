@@ -29,10 +29,21 @@ function openModal(id) {
   document.getElementById('modal-name').textContent = aircraft.name;
   document.getElementById('modal-role').textContent = aircraft.role;
   const historic = aircraft.badge === 'historic';
-  document.getElementById('modal-fleet').textContent = historic ? `Retirado (${aircraft.service || '—'})` : aircraft.fleet;
+  const prototype = aircraft.estado === 'prototipo';
+  document.getElementById('modal-fleet').textContent = historic
+    ? `${prototype ? 'Prototipo' : 'Retirado'} (${aircraft.service || '—'})`
+    : (aircraft.fleet ?? 'Sin cifra oficial');
   document.getElementById('modal-order').textContent = aircraft.onOrder || '—';
   document.getElementById('modal-unit').textContent = aircraft.unit;
   document.getElementById('modal-description').textContent = aircraft.description;
+  renderFacts(aircraft);
+
+  const variantNote = document.getElementById('modal-variant-note');
+  if (variantNote) {
+    variantNote.innerHTML = aircraft.variantNote
+      ? `<strong>Nota de variante</strong><p>${escText(aircraft.variantNote)}</p>`
+      : '';
+  }
 
   const img = document.getElementById('modal-img');
   img.src = aircraft.image;
@@ -48,17 +59,71 @@ function openModal(id) {
 
   const specsContainer = document.getElementById('modal-specs');
   specsContainer.innerHTML = Object.entries(aircraft.specs || {})
-    .map(([key, value]) => `<div><strong>${key}</strong>${value}</div>`)
+    .map(([key, value]) => `<div><strong>${escText(key)}</strong>${escText(value)}</div>`)
     .join('');
 
   const specsNote = document.getElementById('modal-specs-note');
   if (specsNote) specsNote.textContent = aircraft.specsNote || '';
 
   renderVariants(aircraft.variants);
+  renderExtra(aircraft);
 
   const modal = document.getElementById('aircraft-modal');
   modal.classList.add('show');
   modal.scrollTop = 0;
+}
+
+const escText = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/**
+ * Datos de la ficha ampliada (ejército, fabricante, bases…).
+ * Solo aparecen las filas que la aeronave tiene rellenas.
+ */
+function renderFacts(a) {
+  const container = document.getElementById('modal-facts');
+  if (!container) return;
+  const rows = [
+    ['Rama', a.branch],
+    ['Operador', a.operator],
+    ['Apodo', a.nickname],
+    ['Años en España', a.badge === 'historic' ? null : a.service],
+    ['Cifra en servicio', a.fleetNote],
+    ['Total recibido', a.totalReceivedNote ?? a.totalReceived],
+    ['Bases', Array.isArray(a.bases) ? a.bases.join(' · ') : a.bases],
+    ['Fabricante', a.maker],
+    ['País de origen', a.origin],
+    ['Modelo', a.model],
+    ['Subvariante', a.subvariant],
+    ['Condición', a.condition],
+    ['Nº de índice', a.indexId]
+  ].filter(([, v]) => v !== null && v !== undefined && v !== '');
+
+  container.innerHTML = rows
+    .map(([k, v]) => `<div><dt>${k}</dt><dd>${escText(v)}</dd></div>`)
+    .join('');
+}
+
+/** Discrepancias y fuentes, plegadas al final de la ficha. */
+function renderExtra(a) {
+  const container = document.getElementById('modal-extra');
+  if (!container) return;
+  const disc = Array.isArray(a.discrepancies) ? a.discrepancies : [];
+  const src = Array.isArray(a.sources) ? a.sources : [];
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+
+  container.innerHTML = `
+    ${disc.length ? `
+    <details class="extra-block">
+      <summary>Discrepancias y datos por confirmar <span>${disc.length}</span></summary>
+      <ul>${disc.map(d => `<li>${escText(d)}</li>`).join('')}</ul>
+    </details>` : ''}
+    ${src.length ? `
+    <details class="extra-block">
+      <summary>Fuentes <span>${src.length}</span></summary>
+      <ol>${src.map(u => /^https?:\/\//i.test(u)
+        ? `<li><a href="${escText(u)}" target="_blank" rel="noopener noreferrer">${escText(host(u))}</a></li>`
+        : `<li>${escText(u)}</li>`).join('')}</ol>
+    </details>` : ''}`;
 }
 
 /**
@@ -241,14 +306,15 @@ document.addEventListener('DOMContentLoaded', () => {
   renderUnits();
   renderNews();
 
-  // Contadores: solo la flota actual (sin históricas)
+  // Contadores: solo la flota actual del Ejército del Aire y del Espacio
+  // (sin históricas ni aeronaves de Tierra o de la Armada)
   if (typeof aircraftData !== 'undefined') {
-    const current = aircraftData.filter(a => a.badge !== 'historic');
+    const current = aircraftData.filter(a => a.badge !== 'historic' && (!a.branch || a.branch === 'Aire'));
     const combatTypes = fleetCategories.find(c => c.id === 'combate').types.map(t => t.id);
     const combat = current
       .filter(a => combatTypes.includes(a.type))
-      .reduce((sum, a) => sum + a.fleet, 0);
-    const total = current.reduce((sum, a) => sum + a.fleet, 0);
+      .reduce((sum, a) => sum + (a.fleet || 0), 0);
+    const total = current.reduce((sum, a) => sum + (a.fleet || 0), 0);
 
     animateValue('stat-combat', 0, combat, 1600);
     animateValue('stat-total', 0, total, 1800);
