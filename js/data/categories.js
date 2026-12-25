@@ -14,7 +14,8 @@ const fleetCategories = [
     types: [
       { id: "caza", label: "Caza y multirrol" },
       { id: "ataque", label: "Ataque" },
-      { id: "bombardero", label: "Bombardero" }
+      { id: "bombardero", label: "Bombardero" },
+      { id: "torpedero", label: "Torpedero" }
     ]
   },
   {
@@ -24,6 +25,7 @@ const fleetCategories = [
     types: [
       { id: "patrulla", label: "Patrulla marítima y SAR" },
       { id: "reconocimiento", label: "Reconocimiento" },
+      { id: "hidroavion", label: "Hidroaviones y hidrocanoas" },
       { id: "uav", label: "UAV (drones)" }
     ]
   },
@@ -46,14 +48,15 @@ const fleetCategories = [
   },
   {
     id: "helicopteros",
-    label: "Helicópteros",
+    label: "Helicópteros y autogiros",
     icon: "M3 4.5h18 M12 4.5v3.5 M5.5 12.5a6.5 4.5 0 0 1 13 0v.5a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3z M18.5 12h3.5 M9 16l-1.5 3.5h9L15 16",
     types: [
       { id: "helisar", label: "SAR, CSAR y operaciones especiales" },
       { id: "heliescuela", label: "Enseñanza" },
       { id: "helivip", label: "Transporte de autoridades" },
       { id: "heliataque", label: "Ataque y reconocimiento armado" },
-      { id: "heliembarcado", label: "Embarcados (Armada)" }
+      { id: "heliembarcado", label: "Embarcados (Armada)" },
+      { id: "autogiro", label: "Autogiros" }
     ]
   },
   {

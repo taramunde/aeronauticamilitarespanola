@@ -66,3 +66,4 @@ Lotes importados:
 |---|---|
 | `datos/piloto/` | Piloto de 10 fichas |
 | `datos/aerostaticos-1792-1930/` | Aerostáticos 1792-1930 (17 fichas; revisa la del Astra «España» del piloto) |
+| `datos/origenes-1792-1930/` | Orígenes 1792-1930: todas las aeronaves hasta 1930 (129 fichas, incluye los 17 aerostáticos) |

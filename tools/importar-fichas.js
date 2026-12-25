@@ -24,7 +24,8 @@ const path = require('path');
 /** Lotes en orden de entrega. Añade cada lote nuevo AL FINAL. */
 const LOTES = [
   'datos/piloto/Piloto_JSON.json',
-  'datos/aerostaticos-1792-1930/Aerostaticos_CSV.csv'
+  'datos/aerostaticos-1792-1930/Aerostaticos_CSV.csv',
+  'datos/origenes-1792-1930/Origenes_CSV.csv'
 ];
 
 const entradas = process.argv.length > 2 ? process.argv.slice(2) : LOTES;
@@ -87,10 +88,13 @@ function tipo(f) {
   const sub = (f.subcategoria || '').toLowerCase();
   switch (f.categoria) {
     case 'Combate':
+      if (sub.startsWith('caza')) return 'caza';
+      if (sub.includes('torpeder')) return 'torpedero';
       if (sub.includes('bombard')) return 'bombardero';
       if (sub.includes('ataque')) return 'ataque';
       return 'caza';
     case 'Helicópteros':
+      if (sub.includes('autogiro')) return 'autogiro';
       if (sub.includes('ataque')) return 'heliataque';
       if (sub.includes('embarcado') || sub.includes('asw')) return 'heliembarcado';
       if (sub.includes('enseñanza')) return 'heliescuela';
@@ -100,8 +104,9 @@ function tipo(f) {
     case 'Enseñanza': return 'entrenamiento';
     case 'Globos y dirigibles': return sub.includes('dirigible') ? 'dirigible' : 'globo';
     case 'Vigilancia e inteligencia':
-      if (sub.includes('reconoc')) return 'reconocimiento';
-      return 'patrulla';
+      if (sub.includes('hidro')) return 'hidroavion';
+      if (sub.includes('patrulla') || sub.includes('sar')) return 'patrulla';
+      return 'reconocimiento';
     case 'Transporte y apoyo':
       return sub.includes('cisterna') ? 'cisterna' : 'transporte';
     default:
@@ -166,7 +171,7 @@ const valor = v => String(v).replace(/(\d)\s?m3\b/g, '$1 m³');
 function slug(txt) {
   return txt.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
-    .slice(0, 48).replace(/-+$/, '');
+    .split('-').reduce((acc, w) => (acc.length + w.length < 32 ? (acc ? `${acc}-${w}` : w) : acc), '');
 }
 
 /** Años para la tarjeta: «1918-1926 (llegada 1918…)» → «1918-1926». */
