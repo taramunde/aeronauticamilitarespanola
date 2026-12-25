@@ -61,6 +61,7 @@ const fleetCategories = [
     label: "Globos y dirigibles",
     icon: "M3 9.5c0-2.8 4-5 9-5s9 2.2 9 5-4 5-9 5-9-2.2-9-5z M9.5 14.2l.8 3.3h3.4l.8-3.3 M10.3 17.5h3.4v2h-3.4z",
     types: [
+      { id: "globo", label: "Globos" },
       { id: "dirigible", label: "Dirigibles" }
     ]
   }

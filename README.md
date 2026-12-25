@@ -48,10 +48,21 @@ Settings → Pages → Deploy from a branch → `main` / `(root)`.
 
 ## Fichas ampliadas (plantilla v0.1)
 
-Las fichas del formato ampliado se guardan en `datos/` (MD, CSV y JSON con el mismo contenido) y se pasan a la web con el importador:
+Cada lote de fichas se guarda en su carpeta de `datos/` (MD, CSV y/o JSON con el mismo contenido) y se pasa a la web con el importador:
 
 ```bash
-node tools/importar-fichas.js datos/piloto/Piloto_JSON.json
+node tools/importar-fichas.js   # importa todos los lotes
+node tools/tabla-imagenes.js    # actualiza img/README.md (nombres de foto)
 ```
 
-Eso genera `js/data/aircraft-fichas.js`, que no se edita a mano. Si una ficha ya existe en la web (mismo id), la sustituye y conserva su foto; si no existe, la añade. En `AJUSTES`, dentro del script, se fija el id de la web de cada ficha del índice (AE-xxx) y, si hace falta, su estado.
+- El importador lee JSON o CSV y genera `js/data/aircraft-fichas.js`, que no se edita a mano.
+- Si una ficha ya existe en la web (mismo id), la sustituye y conserva su foto; si no existe, la añade.
+- Los lotes se listan en `LOTES`, dentro del script, en orden de entrega: **añade cada lote nuevo al final**. Si un mismo AE-xxx aparece en dos lotes, manda el posterior (así entran las revisiones).
+- En `AJUSTES` se fija el id de la web de cada AE-xxx (que es también el nombre de su foto) y, si hace falta, su estado.
+
+Lotes importados:
+
+| Carpeta | Contenido |
+|---|---|
+| `datos/piloto/` | Piloto de 10 fichas |
+| `datos/aerostaticos-1792-1930/` | Aerostáticos 1792-1930 (17 fichas; revisa la del Astra «España» del piloto) |

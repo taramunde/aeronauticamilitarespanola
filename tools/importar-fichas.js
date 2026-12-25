@@ -1,22 +1,33 @@
 #!/usr/bin/env node
 /**
- * Importa fichas del formato ampliado (plantilla v0.1, JSON) a la web.
+ * Importa fichas del formato ampliado (plantilla v0.1) a la web.
  *
  * Uso:
- *   node tools/importar-fichas.js datos/piloto/Piloto_JSON.json
+ *   node tools/importar-fichas.js            (importa todos los LOTES)
+ *   node tools/importar-fichas.js a.json b.csv   (solo esos archivos)
  *
- * Genera js/data/aircraft-fichas.js. Ese archivo se carga después de
- * aircraft.js y aircraft-historic.js y:
+ * Lee JSON o CSV con las columnas de la plantilla. Genera
+ * js/data/aircraft-fichas.js, que se carga después de aircraft.js y
+ * aircraft-historic.js y:
  *   - sustituye la ficha que ya exista con el mismo id (conservando su imagen),
  *   - o añade la ficha nueva al final.
  *
- * El JSON es la fuente: no edites aircraft-fichas.js a mano, edita el JSON
- * (o AJUSTES, abajo) y vuelve a ejecutar el script.
+ * Si una misma ficha (mismo AE-xxx) aparece en varios lotes, manda la del
+ * lote posterior en la lista: así una revisión sustituye a la anterior.
+ *
+ * Los archivos de datos/ son la fuente: no edites aircraft-fichas.js a mano;
+ * edita los datos (o AJUSTES, abajo) y vuelve a ejecutar el script.
  */
 const fs = require('fs');
 const path = require('path');
 
-const entrada = process.argv[2] || 'datos/piloto/Piloto_JSON.json';
+/** Lotes en orden de entrega. Añade cada lote nuevo AL FINAL. */
+const LOTES = [
+  'datos/piloto/Piloto_JSON.json',
+  'datos/aerostaticos-1792-1930/Aerostaticos_CSV.csv'
+];
+
+const entradas = process.argv.length > 2 ? process.argv.slice(2) : LOTES;
 const salida = path.join(__dirname, '..', 'js', 'data', 'aircraft-fichas.js');
 
 /**
@@ -34,7 +45,24 @@ const AJUSTES = {
   'AE-175': { siteId: 'bf109e1' },
   'AE-454': { siteId: 'ha200r' },
   'AE-651': { siteId: 'astraespana' },
-  'AE-544': { siteId: 'taihurjet', status: 'En pedido · entregas desde 2028' }
+  'AE-544': { siteId: 'taihurjet', status: 'En pedido · entregas desde 2028' },
+  // Lote Aerostáticos 1792-1930
+  'AE-655': { siteId: 'globoproust' },
+  'AE-653': { siteId: 'yonmariacristina' },
+  'AE-652': { siteId: 'esfericolibre' },
+  'AE-654': { siteId: 'parseval' },
+  'AE-656': { siteId: 'torresquevedotq1' },
+  'AE-657': { siteId: 'torresquevedotq2' },
+  'AE-709': { siteId: 'caquotb' },
+  'AE-593': { siteId: 'avorioprassonearmada' },
+  'AE-594': { siteId: 'globolibrearmada' },
+  'AE-595': { siteId: 'scaclaseo' },
+  'AE-596': { siteId: 'sca1520' },
+  'AE-713': { siteId: 'scaflexible' },
+  'AE-711': { siteId: 'avorioprassonec' },
+  'AE-104': { siteId: 'gotadeagua' },
+  'AE-710': { siteId: 'caquotd' },
+  'AE-712': { siteId: 'maldonadomdme1' }
 };
 
 const EJERCITOS = {
@@ -45,7 +73,7 @@ const EJERCITOS = {
 };
 
 // Siglas y nombres propios que no se pasan a minúsculas al convertir el rol
-const SIGLAS = ['ISR', 'ASW', 'ASuW', 'SAR', 'CSAR', 'LAMPS', 'OTAN', 'UAV', 'Marruecos', 'España', 'Canarias'];
+const SIGLAS = ['ISR', 'ASW', 'ASuW', 'SAR', 'CSAR', 'LAMPS', 'OTAN', 'UAV', 'Marruecos', 'España', 'Canarias', 'Dédalo', 'Alhucemas'];
 
 function sentenceCase(txt) {
   if (!txt) return '';
@@ -70,7 +98,7 @@ function tipo(f) {
       return 'helisar';
     case 'Drones/UAV': return 'uav';
     case 'Enseñanza': return 'entrenamiento';
-    case 'Globos y dirigibles': return 'dirigible';
+    case 'Globos y dirigibles': return sub.includes('dirigible') ? 'dirigible' : 'globo';
     case 'Vigilancia e inteligencia':
       if (sub.includes('reconoc')) return 'reconocimiento';
       return 'patrulla';
@@ -112,13 +140,44 @@ const ETIQUETAS = {
   'sensores_en_espana': 'Sensores en España',
   'sensores_lamps_iii': 'Sensores LAMPS III',
   'diámetro_rotor_principal': 'Diámetro del rotor principal',
-  'subida_a_5.000_m': 'Subida a 5.000 m'
+  'subida_a_5.000_m': 'Subida a 5.000 m',
+  'equipo_observacion': 'Equipo de observación',
+  'cable_retencion': 'Cable de retención',
+  'forma_envoltura': 'Forma de la envoltura',
+  'material_envoltura': 'Material de la envoltura'
+};
+// Palabras que en las claves snake_case llegan sin tilde
+const TILDES = {
+  diametro: 'diámetro', tripulacion: 'tripulación', autonomia: 'autonomía',
+  paracaidas: 'paracaídas', camaras: 'cámaras', maximo: 'máximo', maxima: 'máxima',
+  retencion: 'retención', observacion: 'observación', estabilizacion: 'estabilización',
+  modificacion: 'modificación', propulsion: 'propulsión', helices: 'hélices', helice: 'hélice'
 };
 function etiqueta(k) {
   if (ETIQUETAS[k]) return ETIQUETAS[k];
-  if (!k.includes('_')) return k.charAt(0).toUpperCase() + k.slice(1);
-  const s = k.replace(/_/g, ' ');
+  const s = k.split('_').map(w => TILDES[w] || w).join(' ');
   return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+/** «1.000 m3» → «1.000 m³» */
+const valor = v => String(v).replace(/(\d)\s?m3\b/g, '$1 m³');
+
+/** id legible para la web a partir del nombre («Globo de Proust» → globo-de-proust). */
+function slug(txt) {
+  return txt.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+    .slice(0, 48).replace(/-+$/, '');
+}
+
+/** Años para la tarjeta: «1918-1926 (llegada 1918…)» → «1918-1926». */
+function anosCortos(txt) {
+  if (!txt) return null;
+  const m = txt.match(/^\s*~?\d{4}(?:\/\d{4})?(?:\s*-\s*(?:hacia\s+)?(?:\d{4}|\?|actualidad))?/);
+  if (m) return m[0].trim();
+  const anos = (txt.match(/\b1[789]\d\d\b|\b20\d\d\b/g) || []).map(Number);
+  if (!anos.length) return txt;
+  const a = Math.min(...anos), b = Math.max(...anos);
+  return a === b ? String(a) : `${a}-${b}`;
 }
 
 /** Orden de las especificaciones en la ficha (lo que no aparece va al final). */
@@ -140,19 +199,20 @@ function rango(etq) {
 const lista = v => (Array.isArray(v) ? v.filter(Boolean) : v ? [v] : []);
 
 function nombre(f) {
-  const d = f.designacion_espanola;
-  if (!d || /no confirmada/i.test(d) || f.nombre.includes(d)) return f.nombre;
+  const d = (f.designacion_espanola || '').split('(')[0].trim();
+  if (!d || /no confirmada/i.test(f.designacion_espanola) || f.nombre.includes(d)) return f.nombre;
   return /^\d+$/.test(d) ? `${f.nombre} (código ${d})` : `${f.nombre} (${d})`;
 }
 
 function convertir(f) {
   const aj = AJUSTES[f.id] || {};
-  const id = aj.siteId || f.id.toLowerCase();
+  const id = aj.siteId || slug(f.nombre) || f.id.toLowerCase();
   const servicio = cifra(f.en_servicio_2026_12);
   const pedido = cifra(f.en_pedido_2026_12);
   const recibidos = cifra(f.total_recibidos);
   const b = aj.badge || badge(f);
   const anos = f.anos_servicio_espana || null;
+  const anosCorto = anosCortos(anos);
   const img = f.imagen || {};
 
   const ficha = {
@@ -172,7 +232,8 @@ function convertir(f) {
     unit: lista(f.unidades).join(' · '),
     bases: lista(f.bases),
     service: anos,
-    status: aj.status || (b === 'historic' ? `${estadoCorto(f)}${anos ? ` (${anos.replace(/\s*\(.*\)\s*$/, '')})` : ''}` : estadoCorto(f)),
+    serviceShort: anosCorto,
+    status: aj.status || (b === 'historic' ? `${estadoCorto(f)}${anosCorto ? ` (${anosCorto})` : ''}` : estadoCorto(f)),
     estado: f.estado,
     condition: f.condicion,
     badge: b,
@@ -186,7 +247,7 @@ function convertir(f) {
     specsNote: f.subvariante ? `Datos de la subvariante: ${f.subvariante}.` : '',
     specs: Object.fromEntries(
       Object.entries(f.especificaciones || {})
-        .map(([k, v]) => [etiqueta(k), v])
+        .map(([k, v]) => [etiqueta(k), valor(v)])
         .sort((a, b) => rango(a[0]) - rango(b[0]))
     ),
     discrepancies: lista(f.discrepancias_huecos),
@@ -203,22 +264,101 @@ function convertir(f) {
     image: `img/${id}.webp`
   };
   if (aj.image) ficha.image = aj.image;
-  return ficha;
+  // m3 → m³ en todos los textos de la ficha (no en enlaces)
+  const m3 = v => typeof v === 'string' ? (/^https?:/.test(v) ? v : valor(v))
+    : Array.isArray(v) ? v.map(m3)
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'url' || k === 'page' ? x : m3(x)]))
+    : v;
+  return m3(ficha);
 }
 
-const fichas = JSON.parse(fs.readFileSync(entrada, 'utf8')).map(convertir);
+/* ===================== LECTURA DE CSV ===================== */
+function parseCSV(texto) {
+  const filas = []; let fila = []; let campo = ''; let comillas = false;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (comillas) {
+      if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
+      else if (c === '"') comillas = false;
+      else campo += c;
+    } else if (c === '"') comillas = true;
+    else if (c === ',') { fila.push(campo); campo = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && texto[i + 1] === '\n') i++;
+      fila.push(campo); campo = '';
+      if (fila.some(x => x !== '')) filas.push(fila);
+      fila = [];
+    } else campo += c;
+  }
+  if (campo || fila.length) { fila.push(campo); if (fila.some(x => x !== '')) filas.push(fila); }
+  const [cab, ...datos] = filas;
+  return datos.map(r => Object.fromEntries(cab.map((k, i) => [k.trim(), r[i] ?? ''])));
+}
+
+/** Lista de una celda: «a | b», o «['a', 'b']» (formato del piloto). */
+function celdaLista(v) {
+  if (!v) return [];
+  const t = v.trim();
+  if (t.startsWith('[')) return [...t.matchAll(/'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"/g)].map(m => m[1] ?? m[2]);
+  return t.split(/\s\|\s/).map(x => x.trim()).filter(Boolean);
+}
+
+/** Número o texto, igual que en el JSON. */
+function celdaCifra(v) {
+  if (v === '' || v === undefined) return null;
+  return /^\d+$/.test(v.trim()) ? Number(v) : v;
+}
+
+function filaCSV(r) {
+  const vacio = v => (v === '' ? null : v);
+  return {
+    ...Object.fromEntries(Object.entries(r).map(([k, v]) => [k, vacio(v)])),
+    total_recibidos: celdaCifra(r.total_recibidos),
+    en_servicio_2026_12: celdaCifra(r.en_servicio_2026_12),
+    en_pedido_2026_12: celdaCifra(r.en_pedido_2026_12),
+    unidades: celdaLista(r.unidades),
+    bases: celdaLista(r.bases),
+    discrepancias_huecos: celdaLista(r.discrepancias_huecos),
+    fuentes: celdaLista(r.fuentes),
+    especificaciones: r.especificaciones_json ? JSON.parse(r.especificaciones_json) : {},
+    imagen: {
+      url_directa: vacio(r.imagen_url_directa),
+      url_pagina_origen: vacio(r.imagen_url_pagina_origen),
+      autor_credito: vacio(r.imagen_autor_credito),
+      licencia: vacio(r.imagen_licencia),
+      en_servicio_espanol: vacio(r.imagen_en_servicio_espanol),
+      nota: vacio(r.imagen_nota)
+    }
+  };
+}
+
+function leer(archivo) {
+  const texto = fs.readFileSync(archivo, 'utf8').replace(/^\uFEFF/, '');
+  return archivo.toLowerCase().endsWith('.csv') ? parseCSV(texto).map(filaCSV) : JSON.parse(texto);
+}
+
+/* ===================== IMPORTACIÓN ===================== */
+// Mismo AE-xxx en varios lotes: manda el lote posterior
+const porIndice = new Map();
+for (const archivo of entradas) {
+  for (const f of leer(archivo)) {
+    if (porIndice.has(f.id)) porIndice.delete(f.id);
+    porIndice.set(f.id, { ...f, _lote: archivo });
+  }
+}
+const fichas = [...porIndice.values()].map(f => ({ ...convertir(f), lote: f._lote }));
 
 const ids = new Set();
 for (const f of fichas) {
-  if (ids.has(f.id)) throw new Error(`id repetido: ${f.id}`);
+  if (ids.has(f.id)) throw new Error(`id repetido: ${f.id} (añade un siteId en AJUSTES)`);
   ids.add(f.id);
 }
 
 const cabecera = `/**
  * FICHAS AMPLIADAS (plantilla v0.1) — ARCHIVO GENERADO, NO EDITAR A MANO.
  *
- * Origen: ${entrada.replace(/\\/g, '/')}
- * Regenerar con: node tools/importar-fichas.js ${entrada.replace(/\\/g, '/')}
+ * Lotes: ${entradas.map(e => e.replace(/\\/g, '/')).join(', ')}
+ * Regenerar con: node tools/importar-fichas.js
  *
  * Se carga después de aircraft.js y aircraft-historic.js. Si una ficha ya
  * existe (mismo id), la sustituye conservando su imagen y su crédito;
@@ -241,5 +381,5 @@ const codigo = `${cabecera}(function () {
 `;
 
 fs.writeFileSync(salida, codigo);
-console.log(`${fichas.length} fichas → ${path.relative(process.cwd(), salida)}`);
+console.log(`${fichas.length} fichas de ${entradas.length} lote(s) → ${path.relative(process.cwd(), salida)}`);
 for (const f of fichas) console.log(`  ${f.indexId}  ${f.id.padEnd(13)} ${f.type.padEnd(14)} ${f.badge.padEnd(8)} ${f.name}`);

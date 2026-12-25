@@ -31,7 +31,7 @@ function openModal(id) {
   const historic = aircraft.badge === 'historic';
   const prototype = aircraft.estado === 'prototipo';
   document.getElementById('modal-fleet').textContent = historic
-    ? `${prototype ? 'Prototipo' : 'Retirado'} (${aircraft.service || '—'})`
+    ? `${prototype ? 'Prototipo' : 'Retirado'} (${aircraft.serviceShort || aircraft.service || '—'})`
     : (aircraft.fleet ?? 'Sin cifra oficial');
   document.getElementById('modal-order').textContent = aircraft.onOrder || '—';
   document.getElementById('modal-unit').textContent = aircraft.unit;
@@ -86,7 +86,7 @@ function renderFacts(a) {
     ['Rama', a.branch],
     ['Operador', a.operator],
     ['Apodo', a.nickname],
-    ['Años en España', a.badge === 'historic' ? null : a.service],
+    ['Años en España', a.badge === 'historic' && a.service === a.serviceShort ? null : a.service],
     ['Cifra en servicio', a.fleetNote],
     ['Total recibido', a.totalReceivedNote ?? a.totalReceived],
     ['Bases', Array.isArray(a.bases) ? a.bases.join(' · ') : a.bases],

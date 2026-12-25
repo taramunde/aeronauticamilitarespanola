@@ -43,7 +43,7 @@ function createAircraftCard(aircraft) {
   const badgeText = { active: 'Operativo', order: 'En expansión / Pedido', retire: 'En retirada', historic: 'Histórico' }[aircraft.badge] || aircraft.status;
   const historic = aircraft.badge === 'historic';
   const fleetText = historic
-    ? `<span class="fleet-years">${escHtml(aircraft.service || '')}</span>`
+    ? `<span class="fleet-years">${escHtml(aircraft.serviceShort || aircraft.service || '')}</span>`
     : `${aircraft.fleet ?? 's/d'}${aircraft.onOrder ? `<span class="fleet-order">+${aircraft.onOrder}</span>` : ''}`;
   const BRANCH = { Tierra: 'Ejército de Tierra', Armada: 'Armada' };
   const branch = BRANCH[aircraft.branch] ? `<span class="branch-chip branch-${aircraft.branch.toLowerCase()}">${BRANCH[aircraft.branch]}</span>` : '';
