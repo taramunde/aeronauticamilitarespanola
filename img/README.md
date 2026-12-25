@@ -25,7 +25,7 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `superpuma.jpg` | Aérospatiale AS332 Super Puma (HD.21) | — |
 | `s76.jpg` | Sikorsky S-76C (HE.24 / HD.24) | — |
 | `h175m.jpg` | Airbus H175M | — |
-| `casa2111.webp` | CASA 2.111B (B.2I) | — |
+| `casa2111.webp` | CASA 2.111B (B.2I) | ✅ |
 | `sm79.webp` | Savoia-Marchetti SM.79 (B.3) | ✅ |
 | `buchon.webp` | Hispano HA-1112-M1L «Buchón» (C.4K) | ✅ |
 | `supersaeta.webp` | Hispano HA-220 Super Saeta (A.10) | — |
@@ -187,15 +187,6 @@ Descarga la foto, guárdala con el nombre indicado y súbela aquí. Revisa la li
 - Licencia: oficial/fabricante; licencia libre no consta en la página (confirmar reutilización antes de publicar)
 - Ejemplar español: sí
 - Nota: MQ-9A Block 5 español en la nota de entrega final de GA-ASI de 30-11-2020. URL directa verificada el 24-12-2026 (respuesta 200, sin texto extraíble por ser imagen).
-
-### `casa2111.webp` — CASA 2.111B (B.2I)
-
-- Descarga directa: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/He111_axb01.jpg/120px-He111_axb01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20071120164108
-- Página de origen: https://commons.wikimedia.org/wiki/File:He111_axb01.jpg
-- Autor / crédito: Alexander Buschorn (Axb)
-- Licencia: CC BY-SA 3.0 Unported / GNU-FDL
-- Ejemplar español: sí
-- Nota: He 111/CASA 2.111 de las Fuerzas Aéreas españolas con camuflaje original oliváceo/azul en Colonia-Bonn, 1975; la ficha de Commons no confirma que sea específicamente un 2.111B frente a otra subvariante Merlin. Resolución baja (529 × 464); buscar sustituta apaisada de mayor resolución antes de publicar.
 
 ### `tigrehade.webp` — EC665 Tigre HAD-E (HA.28)
 
