@@ -882,7 +882,15 @@ body.sheet-open, body.nav-locked { overflow: hidden; }
 .fleet-empty p { margin-bottom: 1rem; }
 
 /* ---------- Tarjetas (botón) ---------- */
-.ac-card { display: block; width: 100%; text-align: left; color: var(--text); font: inherit; }
+/* La tarjeta es un <button>: los botones centran su contenido en vertical,
+   así que se fuerza columna desde arriba para que la foto no baje cuando la
+   tarjeta se estira a la altura de la de al lado. */
+.ac-card {
+  display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch;
+  width: 100%; text-align: left; color: var(--text); font: inherit;
+}
+.ac-card .card-img { flex: none; }
+.ac-card .card-body { flex: 1 1 auto; }
 .ac-card .card-body, .ac-card .role, .ac-card .fleet, .ac-card .status { display: block; }
 .ac-card .badge { display: inline-block; }
 .fleet-order { font-size: 0.9rem; color: var(--warning); margin-left: 0.4rem; }
@@ -1132,6 +1140,8 @@ nav.menu-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 
 .branch-chip {
   display: inline-block;
+  justify-self: start; /* en la vista de lista no se estira a todo el ancho */
+  width: fit-content;
   margin: 0.2rem 0 0.3rem;
   padding: 0.05rem 0.45rem;
   border-radius: 4px;
