@@ -45,7 +45,7 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `parseval.webp` | Globo cometa Parseval-Siegsfeld | — |
 | `torresquevedotq1.webp` | Dirigible Torres Quevedo TQ-1 | — |
 | `torresquevedotq2.webp` | Dirigible Torres Quevedo TQ-2 | — |
-| `astraespana.webp` | Dirigible Astra «España» | — |
+| `astraespana.webp` | Dirigible Astra «España» | ✅ |
 | `caquotb.webp` | Globo cometa Caquot tipo B | — |
 | `avorioprassonearmada.webp` | Globo cautivo Avorio-Prassone 1.100 m³ | — |
 | `globolibrearmada.webp` | Globo libre 1.000 m³ | — |
@@ -178,14 +178,6 @@ Descarga la foto, guárdala con el nombre indicado y súbela aquí. Revisa la li
 - Licencia: Dominio público (publicada en 1908; verificar ficha en Wikimedia Commons antes de reutilizar a gran tamaño)
 - Ejemplar español: sí
 - Nota: Ejemplar español en Guadalajara, 1908 (Blanco y Negro, 19-09-1908), vía Wikimedia Commons; miniatura verificada en la página consultada.
-
-### `astraespana.webp` — Dirigible Astra «España»
-
-- Página de origen: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=310008
-- Autor / crédito: —
-- Licencia: —
-- Ejemplar español: sí
-- Nota: Existen fotos históricas del «España» en Guadalajara/Madrid reproducidas en publicaciones de Defensa (p. ej. Nuevo Mundo, 12-05-1910; foto Branger, fondo SHYCEA), pero no se localizó URL directa libre verificada en Commons/archivos; no usar fotos de Astra-Torres como si fueran este dirigible.
 
 ### `caquotb.webp` — Globo cometa Caquot tipo B
 
