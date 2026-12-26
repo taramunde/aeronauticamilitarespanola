@@ -75,8 +75,8 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `yonmariacristina.webp` | Globo esférico Yon «María Cristina» | — |
 | `esfericolibre.webp` | Globo esférico libre (~1.000 m³) | — |
 | `parseval.webp` | Globo cometa Parseval-Siegsfeld | — |
-| `torresquevedotq1.webp` | Dirigible Torres Quevedo TQ-1 | — |
-| `torresquevedotq2.webp` | Dirigible Torres Quevedo TQ-2 | — |
+| `torresquevedotq1.webp` | Dirigible Torres Quevedo TQ-1 | ✅ |
+| `torresquevedotq2.webp` | Dirigible Torres Quevedo TQ-2 | ✅ |
 | `vilanova-acedo-bleriot-xi.webp` | Vilanova-Acedo (Blériot XI) | — |
 | `astraespana.webp` | Dirigible Astra «España» | ✅ |
 | `bristol-prier.webp` | Bristol Prier | — |
@@ -296,23 +296,6 @@ Descarga la foto, guárdala con el nombre indicado y súbela aquí. Revisa la li
 - Licencia: —
 - Ejemplar español: sí
 - Nota: Fotos españolas de época (Guadalajara, Melilla) constan en IHCA/SHYCEA y en la ficha oficial de Melilla, sin URL directa libre verificada; la imagen genérica alemana de 1916 no se incrusta por no ser ejemplar español.
-
-### `torresquevedotq1.webp` — Dirigible Torres Quevedo TQ-1
-
-- Página de origen: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=310008
-- Autor / crédito: —
-- Licencia: —
-- Ejemplar español: sí
-- Nota: Sin foto libre verificada identificable específicamente como TQ-1 (la foto de Blanco y Negro de septiembre de 1908 corresponde ya a la configuración TQ-2 y se asigna a AE-657).
-
-### `torresquevedotq2.webp` — Dirigible Torres Quevedo TQ-2
-
-- Descarga directa: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/1908-09-19%2C_Blanco_y_Negro%2C_El_parque_aerost%C3%A1tico_de_Guadalajara_%28c%29_Dirigible_Torres_Quevedo_construido_en_el_parque.jpg/250px-1908-09-19%2C_Blanco_y_Negro%2C_El_parque_aerost%C3%A1tico_de_Guadalajara_%28c%29_Dirigible_Torres_Quevedo_construido_en_el_parque.jpg
-- Página de origen: https://es.wikipedia.org/wiki/Astra-Torres_(dirigible)
-- Autor / crédito: Blanco y Negro (1908), autor no identificado
-- Licencia: Dominio público (publicada en 1908; verificar ficha en Wikimedia Commons antes de reutilizar a gran tamaño)
-- Ejemplar español: sí
-- Nota: Ejemplar español en Guadalajara, 1908 (Blanco y Negro, 19-09-1908), vía Wikimedia Commons; miniatura verificada en la página consultada.
 
 ### `vilanova-acedo-bleriot-xi.webp` — Vilanova-Acedo (Blériot XI)
 
