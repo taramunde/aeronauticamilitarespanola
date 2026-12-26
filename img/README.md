@@ -9,7 +9,17 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | Archivo | Aeronave | Subida |
 |---|---|---|
 | `eurofighter.webp` | Eurofighter Typhoon (C.16) | ✅ |
-| `ef18mhornet.webp` | EF-18M Hornet (C.15) | ✅ |
+| `ef18a.webp` | McDonnell Douglas EF-18A Hornet (C.15) | — |
+| `ef18b.webp` | McDonnell Douglas EF-18B Hornet (CE.15) | — |
+| `ef18aplus.webp` | McDonnell Douglas EF-18A+ Hornet (C.15) | — |
+| `ef18bplus.webp` | McDonnell Douglas EF-18B+ Hornet (CE.15) | — |
+| `ef18mhornet.webp` | McDonnell Douglas EF-18M Hornet (C.15M) | ✅ |
+| `ef18bm.webp` | McDonnell Douglas EF-18BM Hornet (CE.15M) | — |
+| `fa18aplus.webp` | McDonnell Douglas F/A-18A+ Hornet ex-US Navy (C.15) | — |
+| `sf5a.webp` | CASA-Northrop SF-5A Freedom Fighter (C.9, después A.9) | — |
+| `srf5a.webp` | CASA-Northrop SRF-5A Freedom Fighter (CR.9, después AR.9) | — |
+| `sf5b.webp` | CASA-Northrop SF-5B Freedom Fighter (CE.9, después AE.9) | — |
+| `sf5bplus.webp` | CASA-Northrop SF-5B+ (AE.9) | — |
 | `northropf5m.webp` | Northrop F-5M (AE.9) | ✅ |
 | `airbusa330mrtt.webp` | Airbus A330 MRTT (TK.24) | ✅ |
 | `airbusa400matlas.webp` | Airbus A400M Atlas (T.23) | ✅ |
@@ -22,18 +32,40 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `taihurjet.webp` | TAI Hürjet configuración española «Saeta II» | ✅ |
 | `mq9.jpg` | MQ-9A Predator B (NR.05) | — |
 | `nh90.jpg` | NH90 «Lobo» (HD.29) | — |
-| `superpuma.jpg` | Aérospatiale AS332 Super Puma (HD.21) | — |
+| `as332b.webp` | Aérospatiale AS332B Super Puma (HD.21) | ✅ |
+| `as332b1.webp` | Aérospatiale AS332B1 Super Puma (HD.21 / HT.21) | ✅ |
+| `as332c.webp` | Aérospatiale AS332C Super Puma (HD.21-15) | — |
+| `as332c1e.webp` | Airbus AS332C1e Super Puma / H215 (HD.21) | — |
+| `as332m1.webp` | Aérospatiale AS332M1 Super Puma (HT.21A) | — |
+| `as532ul.webp` | Eurocopter AS532UL Cougar (HT.27) | — |
+| `as332famet.webp` | Aérospatiale AS332B / B1 Super Puma FAMET (HU.21) | ✅ |
 | `s76.jpg` | Sikorsky S-76C (HE.24 / HD.24) | — |
 | `h175m.jpg` | Airbus H175M | — |
 | `casa2111.webp` | CASA 2.111B (B.2I) | ✅ |
 | `sm79.webp` | Savoia-Marchetti SM.79 (B.3) | ✅ |
-| `buchon.webp` | Hispano HA-1112-M1L «Buchón» (C.4K) | ✅ |
+| `ha1109j1l.webp` | Hispano Aviación HA-1109-J1L | — |
+| `ha1112k1l.webp` | Hispano Aviación HA-1112-K1L «Tripala» (C.4J) | — |
+| `buchon.webp` | Hispano Aviación HA-1112-M1L «Buchón» (C.4K) | ✅ |
+| `ha1110k1l.webp` | Hispano Aviación HA-1110-K1L | — |
+| `ha1112m4l.webp` | Hispano Aviación HA-1112-M4L | — |
 | `supersaeta.webp` | Hispano HA-220 Super Saeta (A.10) | — |
 | `f4c.webp` | McDonnell Douglas F-4C Phantom II (C.12) | ✅ |
-| `miragef1.webp` | Dassault Mirage F1 (C.14) | — |
+| `miragef1ce.webp` | Dassault Mirage F1CE (C.14A) | — |
+| `miragef1be.webp` | Dassault Mirage F1BE (CE.14A) | — |
+| `miragef1ee.webp` | Dassault Mirage F1EE (C.14B) | — |
+| `miragef1eda.webp` | Dassault Mirage F1EDA ex-Catar (C.14C) | — |
+| `miragef1dda.webp` | Dassault Mirage F1DDA ex-Catar (CE.14C) | — |
+| `miragef1c.webp` | Dassault Mirage F1C ex-Armée de l'Air (C.14A) | — |
+| `miragef1b.webp` | Dassault Mirage F1B ex-Armée de l'Air (CE.14A) | — |
+| `miragef1m.webp` | Dassault Mirage F1M | — |
+| `miragef1bm.webp` | Dassault Mirage F1BM | — |
 | `rf4c.webp` | McDonnell Douglas RF-4C Phantom II (CR.12) | — |
-| `p3orion.webp` | Lockheed P-3 Orion (P.3) | — |
+| `p3a.webp` | Lockheed P-3A Orion (P.3A) | — |
+| `p3b.webp` | Lockheed P-3B Orion (P.3B) | — |
+| `p3orion.webp` | Lockheed P-3M Orion (P.3M) | — |
 | `c130h.webp` | Lockheed C-130H Hercules (T.10) | — |
+| `kc130h.webp` | Lockheed KC-130H Hercules (TK.10) | — |
+| `c130h30.webp` | Lockheed C-130H-30 Hercules (TL.10) | — |
 | `tigrehade.webp` | EC665 Tigre HAD-E (HA.28) | — |
 | `sh60bblock0.webp` | SH-60B Seahawk (HS.23) | — |
 | `i16tipo10.webp` | Polikarpov I-16 tipo 10 «Mosca» (CM) | — |

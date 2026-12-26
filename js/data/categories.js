@@ -54,6 +54,7 @@ const fleetCategories = [
       { id: "helisar", label: "SAR, CSAR y operaciones especiales" },
       { id: "heliescuela", label: "Enseñanza" },
       { id: "helivip", label: "Transporte de autoridades" },
+      { id: "helitransporte", label: "Maniobra y transporte" },
       { id: "heliataque", label: "Ataque y reconocimiento armado" },
       { id: "heliembarcado", label: "Embarcados (Armada)" },
       { id: "autogiro", label: "Autogiros" }

@@ -37,21 +37,21 @@ const aircraftData = [
     }
   },
   {
-    id: "ef18mhornet",
-    name: "EF-18M Hornet (C.15)",
-    role: "Caza multirrol",
-    type: "caza",
-    fleet: 81,
-    onOrder: 0,
-    unit: "Ala 12 (Torrejón), Ala 15 (Zaragoza) y Ala 46 (Gando)",
-    status: "Retiro gradual Canarias (dic 2026)",
-    badge: "retire",
-    image: "img/ef18mhornet.webp",
-    description: "Versión española del F/A-18 Hornet de McDonnell Douglas. La E de su nombre se refiere a España. Se compraron 72 aviones (60 monoplazas EF-18A y 12 biplazas EF-18B), y el C.15 entró en servicio el 10 de julio de 1986. Entre 1995 y 2000 se añadieron 24 F/A-18A procedentes de la US Navy, que se modificaron al estándar EF-18A+ y se destinaron a Canarias. La flota peninsular se modernizó al estándar EF-18M, con nueva aviónica y la integración del IRIS-T, el AMRAAM y el misil de crucero Taurus. Los últimos Hornet de Gando se retiran en diciembre de 2026 y los Eurofighter Halcón irán sustituyendo al resto.",
-    specsNote: "Datos del EF-18M monoplaza (C.15). El biplaza se designa CE.15.",
-    specs: {
-      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+    "id": "ef18a",
+    "name": "McDonnell Douglas EF-18A Hornet (C.15)",
+    "role": "Caza polivalente monoplaza",
+    "type": "caza",
+    "badge": "historic",
+    "status": "Modernizado a EF-18A+ y EF-18M",
+    "service": "1986–años 90",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "totalReceived": 60,
+    "description": "Versión monoplaza española del F/A-18A, la E por España. El contrato se firmó el 31 de mayo de 1983 por 72 Hornet (60 EF-18A y 12 EF-18B) más 12 opciones que no se ejercieron, y el C.15 entró en servicio el 10 de julio de 1986. En los años noventa estos aviones pasaron al estándar EF-18A+ y, a principios de los 2000, al EF-18M, así que hoy ninguno vuela en su configuración original.",
+    "specsNote": "Datos del EF-18A de entrega (configuración F/A-18A).",
+    "specs": {
+      "Tripulación": "1",
       "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
       "Altura": "4,66 m",
       "Peso vacío": "10.455 kg",
       "Peso máx. despegue": "25.401 kg",
@@ -59,9 +59,350 @@ const aircraftData = [
       "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
       "Techo de servicio": "15.240 m",
       "Radio de combate": "740 km",
-      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje (IRIS-T, AMRAAM, HARM, Taurus, bombas guiadas)",
-      "Tripulación": "1"
-    }
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje (AIM-7 Sparrow, AIM-9 Sidewinder, HARM, bombas)"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ef18a.webp"
+  },
+  {
+    "id": "ef18b",
+    "name": "McDonnell Douglas EF-18B Hornet (CE.15)",
+    "role": "Biplaza de entrenamiento y combate",
+    "type": "caza",
+    "badge": "historic",
+    "status": "Modernizado a EF-18B+ y EF-18BM",
+    "service": "1986–años 90",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "totalReceived": 12,
+    "description": "Versión biplaza del EF-18, derivada del F/A-18B, con el instructor en la cabina trasera. España recibió 12 dentro del contrato de 72 Hornet. Conserva la capacidad de combate del monoplaza y sirvió para la conversión de los pilotos al Hornet. Igual que los EF-18A, pasó a EF-18B+ en los años noventa y más tarde a EF-18BM.",
+    "specsNote": "Datos del EF-18B de entrega (configuración F/A-18B). Misma célula y motores que el EF-18A.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km",
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ef18b.webp"
+  },
+  {
+    "id": "ef18aplus",
+    "name": "McDonnell Douglas EF-18A+ Hornet (C.15)",
+    "role": "Caza polivalente monoplaza",
+    "type": "caza",
+    "badge": "historic",
+    "status": "Modernizado después a EF-18M",
+    "service": "años 90–años 2000",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "description": "Primera modernización de los EF-18A. En 1993 se anunció el plan para llevar la flota al nivel del F/A-18C/D: McDonnell Douglas modernizó 46 aviones y CASA el resto. La mayoría de los cambios fueron de informática y software, con algunos cambios en los pilones de armamento. Después de esta etapa los aviones pasaron por la gran modernización de media vida que los convirtió en EF-18M.",
+    "specsNote": "Célula y motores del EF-18A; cambian la aviónica y el software.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km",
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ef18aplus.webp"
+  },
+  {
+    "id": "ef18bplus",
+    "name": "McDonnell Douglas EF-18B+ Hornet (CE.15)",
+    "role": "Biplaza de entrenamiento y combate",
+    "type": "caza",
+    "badge": "historic",
+    "status": "Modernizado después a EF-18BM",
+    "service": "años 90–años 2000",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "description": "Primera modernización de los biplazas EF-18B, dentro del mismo programa de 1993 que llevó a los monoplazas al estándar EF-18A+, equivalente al F/A-18C/D. Los cambios fueron sobre todo de informática y software. Más tarde estos biplazas pasaron a EF-18BM.",
+    "specsNote": "Célula y motores del EF-18B; cambian la aviónica y el software.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ef18bplus.webp"
+  },
+  {
+    "id": "ef18mhornet",
+    "name": "McDonnell Douglas EF-18M Hornet (C.15M)",
+    "role": "Caza polivalente monoplaza",
+    "type": "caza",
+    "badge": "active",
+    "fleet": 49,
+    "status": "En servicio · previsto hasta mediados de los años 2030",
+    "service": "Principios de los 2000–actualidad",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "description": "Modernización de media vida que EADS CASA hizo en Getafe a principios de los años 2000 a 67 EF-18A/B, con nueva aviónica, navegación y comunicaciones. Introdujo el misil IRIS-T en las puntas de ala y amplió el armamento con AMRAAM y el misil de crucero Taurus. Quedan 49 monoplazas en las Alas 12 y 15, y Defensa prevé mantenerlos en vuelo hasta mediados de la próxima década, por encima de lo previsto al principio.",
+    "specsNote": "Datos del EF-18M monoplaza (C.15M).",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km",
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje (IRIS-T, AMRAAM, HARM, Taurus, bombas guiadas)"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers",
+      "https://www.flightglobal.com/horet-delivered/58809.article",
+      "https://www.defensa.com/espana/f-18m-hornet-ejercito-aire-espacio-volaran-rompiendo-previsiones"
+    ],
+    "onOrder": 0,
+    "image": "img/ef18mhornet.webp"
+  },
+  {
+    "id": "ef18bm",
+    "name": "McDonnell Douglas EF-18BM Hornet (CE.15M)",
+    "role": "Biplaza de entrenamiento y combate",
+    "type": "caza",
+    "badge": "active",
+    "fleet": 12,
+    "status": "En servicio",
+    "service": "Principios de los 2000–actualidad",
+    "unit": "Ala 12 (Torrejón) y Ala 15 (Zaragoza)",
+    "description": "Versión biplaza modernizada del Hornet, resultado de la misma modernización de media vida de EADS CASA que dio lugar al EF-18M. Los 12 biplazas recibidos siguen en servicio y se usan para la formación de pilotos de Hornet y para misiones de combate con dos tripulantes.",
+    "specsNote": "Datos del EF-18BM biplaza (CE.15M). Misma célula y motores que el monoplaza.",
+    "specs": {
+      "Tripulación": "2",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km",
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers"
+    ],
+    "onOrder": 0,
+    "image": "img/ef18bm.webp"
+  },
+  {
+    "id": "fa18aplus",
+    "name": "McDonnell Douglas F/A-18A+ Hornet ex-US Navy (C.15)",
+    "role": "Caza polivalente monoplaza",
+    "type": "caza",
+    "badge": "retire",
+    "fleet": 6,
+    "status": "Baja oficial en diciembre de 2026",
+    "service": "1995–2026",
+    "unit": "Ala 46 (Gando) · últimos seis, Ala 15 (Zaragoza)",
+    "totalReceived": 24,
+    "description": "Entre 1995 y 1999 España compró 24 F/A-18A de segunda mano a la US Navy, actualizados al nivel F/A-18A+, equivalente al F/A-18C. Se destinaron a Canarias, donde equiparon al 462 Escuadrón del Ala 46 en Gando y no pasaron por la modernización EF-18M. El 26 de junio de 2026 se despidieron en Gando los seis últimos, que vuelan en el Ala 15 de Zaragoza hasta su baja oficial en diciembre.",
+    "specsNote": "Datos del F/A-18A+ (célula F/A-18A de la US Navy).",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "17,07 m",
+      "Envergadura": "11,43 m (12,31 m con misiles en las puntas)",
+      "Altura": "4,66 m",
+      "Peso vacío": "10.455 kg",
+      "Peso máx. despegue": "25.401 kg",
+      "Motores": "2 × General Electric F404-GE-400 (71,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,8 (1.915 km/h a 12.190 m)",
+      "Techo de servicio": "15.240 m",
+      "Radio de combate": "740 km",
+      "Armamento": "Cañón M61A1 Vulcan de 20 mm; 9 puntos de anclaje"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/McDonnell_Douglas_EF-18_Hornet",
+      "https://aeronavesmilitaresespanolas.com/f-18-ejercito-del-aire/",
+      "https://www.ecured.cu/F/A-18",
+      "https://keymilitary.com/article/spanish-stingers",
+      "https://migflug.com/air-forces/spanish-air-and-space-force/"
+    ],
+    "onOrder": 0,
+    "image": "img/fa18aplus.webp"
+  },
+  {
+    "id": "sf5a",
+    "name": "CASA-Northrop SF-5A Freedom Fighter (C.9, después A.9)",
+    "role": "Caza y ataque monoplaza",
+    "type": "caza",
+    "badge": "historic",
+    "status": "Retirado en 1998",
+    "service": "1969–1998",
+    "unit": "Ala 21 (Morón) · después Ala 23 (Talavera la Real)",
+    "totalReceived": 18,
+    "description": "Monoplaza de caza y ataque que CASA fabricó bajo licencia de Northrop entre 1969 y 1971; la S de SF-5 indica que es español. Se designó C.9 y pasó a A.9 cuando cambió su misión principal a ataque. Voló en los Escuadrones 211 y 212 del Ala 21 de Morón. Al disolverse el Ala 21 en octubre de 1992, seis SF-5A y SRF-5A pasaron al Ala 23 y el resto se desguazó. Se retiró en 1998.",
+    "specsNote": "Datos del F-5A de serie.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "14,38 m",
+      "Envergadura": "7,70 m",
+      "Motores": "2 × General Electric J85-GE-13 (18,1 kN con poscombustión)",
+      "Altura": "4,01 m",
+      "Peso vacío": "3.667 kg",
+      "Peso máx. despegue": "9.374 kg",
+      "Velocidad máxima": "Mach 1,4",
+      "Techo de servicio": "15.390 m",
+      "Armamento": "2 cañones M39 de 20 mm en el morro; bombas y cohetes en 5 puntos de anclaje"
+    },
+    "sources": [
+      "https://www.defensa.com/en-abierto/talavera-real-50-anos-entrenamiento-vuelo-avanzado",
+      "https://www.outono.net/elentir/2025/04/23/el-avion-de-reconocimiento-espanol-srf-5a-explicado-por-uno-de-sus-antiguos-pilotos/",
+      "https://www.joebaugher.com/usaf_fighters/f5_24.html",
+      "https://en.wikipedia.org/wiki/Northrop_F-5"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/sf5a.webp"
+  },
+  {
+    "id": "srf5a",
+    "name": "CASA-Northrop SRF-5A Freedom Fighter (CR.9, después AR.9)",
+    "role": "Reconocimiento fotográfico",
+    "type": "reconocimiento",
+    "badge": "historic",
+    "status": "Retirado en 1998",
+    "service": "1970–1998",
+    "unit": "Ala 21 (Morón) · después Ala 23 (Talavera la Real)",
+    "totalReceived": 18,
+    "description": "Versión monoplaza de reconocimiento con un morro de cuatro cámaras. España recibió 18, fabricados entre 1970 y 1972 y designados CR.9 y después AR.9. El último F-5 que entregó CASA fue un SRF-5A, el CR.9-070, el 11 de abril de 1972, para el 212 Escuadrón del Ala 21 de Morón. Se retiró en 1998 junto a los SF-5A.",
+    "specsNote": "Célula del F-5A con morro de cámaras.",
+    "specs": {
+      "Tripulación": "1",
+      "Envergadura": "7,70 m",
+      "Motores": "2 × General Electric J85-GE-13 (18,1 kN con poscombustión)",
+      "Velocidad máxima": "Mach 1,4",
+      "Equipo": "Morro con 4 cámaras de reconocimiento"
+    },
+    "sources": [
+      "https://www.defensa.com/en-abierto/talavera-real-50-anos-entrenamiento-vuelo-avanzado",
+      "https://www.outono.net/elentir/2025/04/23/el-avion-de-reconocimiento-espanol-srf-5a-explicado-por-uno-de-sus-antiguos-pilotos/",
+      "https://www.joebaugher.com/usaf_fighters/f5_24.html",
+      "https://en.wikipedia.org/wiki/Northrop_F-5"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/srf5a.webp"
+  },
+  {
+    "id": "sf5b",
+    "name": "CASA-Northrop SF-5B Freedom Fighter (CE.9, después AE.9)",
+    "role": "Entrenador avanzado biplaza",
+    "type": "entrenamiento",
+    "badge": "historic",
+    "status": "Modernizado a SF-5B+ y F-5M",
+    "service": "1969–1991",
+    "unit": "Ala 21 (Morón) y Ala 23 (Talavera la Real)",
+    "totalReceived": 34,
+    "description": "Biplaza de entrenamiento avanzado, sin los cañones del morro pero con capacidad de combate. Se fabricaron 34 entre 1967 y 1969; los ocho primeros llegaron de Estados Unidos en piezas y se montaron en Getafe. El primero, CE.9-001, voló el 22 de mayo de 1968 y se entregó al Ejército del Aire el 16 de junio de 1969. Desde 1991 pasaron al estándar SF-5B+ y después al F-5M.",
+    "specsNote": "Datos del F-5B de serie.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "14,12 m",
+      "Envergadura": "7,70 m",
+      "Motores": "2 × General Electric J85-GE-13 (18,1 kN con poscombustión)",
+      "Altura": "3,99 m",
+      "Peso cargado": "9.380 kg",
+      "Velocidad máxima": "1.424 km/h",
+      "Techo de servicio": "15.850 m"
+    },
+    "sources": [
+      "https://www.defensa.com/en-abierto/talavera-real-50-anos-entrenamiento-vuelo-avanzado",
+      "https://www.outono.net/elentir/2025/04/23/el-avion-de-reconocimiento-espanol-srf-5a-explicado-por-uno-de-sus-antiguos-pilotos/",
+      "https://www.joebaugher.com/usaf_fighters/f5_24.html",
+      "https://en.wikipedia.org/wiki/Northrop_F-5",
+      "https://aviagraphers.net/index.php/armed-forces-reports/97-ejercito-del-aire-300-000-flight-hours-f-5"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/sf5b.webp"
+  },
+  {
+    "id": "sf5bplus",
+    "name": "CASA-Northrop SF-5B+ (AE.9)",
+    "role": "Entrenador avanzado biplaza",
+    "type": "entrenamiento",
+    "badge": "historic",
+    "status": "Modernizado después a F-5M",
+    "service": "1991–años 2000",
+    "unit": "Ala 23 (Talavera la Real)",
+    "description": "Primera modernización de los biplazas SF-5B. El plan preveía devolver al Ejército del Aire el primer avión modificado el 24 de junio de 1991 y el último el 12 de diciembre de 1994. Desde 1998 fue el único F-5 en servicio, tras la retirada de los SF-5A y SRF-5A. A partir de 2000 recibió la segunda modernización, que lo convirtió en F-5M.",
+    "specsNote": "Célula y motores del SF-5B; cambia la aviónica.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "14,12 m",
+      "Envergadura": "7,70 m",
+      "Motores": "2 × General Electric J85-GE-13 (18,1 kN con poscombustión)",
+      "Altura": "3,99 m",
+      "Velocidad máxima": "1.424 km/h"
+    },
+    "sources": [
+      "https://www.defensa.com/en-abierto/talavera-real-50-anos-entrenamiento-vuelo-avanzado",
+      "https://www.outono.net/elentir/2025/04/23/el-avion-de-reconocimiento-espanol-srf-5a-explicado-por-uno-de-sus-antiguos-pilotos/",
+      "https://www.joebaugher.com/usaf_fighters/f5_24.html",
+      "https://en.wikipedia.org/wiki/Northrop_F-5"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/sf5bplus.webp"
   },
   {
     id: "northropf5m",
@@ -74,7 +415,7 @@ const aircraftData = [
     status: "A retirar (Hürjet desde 2028)",
     badge: "retire",
     image: "img/northropf5m.webp",
-    description: "Biplaza supersónico que CASA fabricó bajo licencia de Northrop. Llegó a Talavera la Real el 12 de noviembre de 1970 para sustituir al T-33 y al F-86 Sabre. Se recibieron 34 F-5B biplazas, a los que se sumaron F-5A monoplazas y RF-5A de reconocimiento. Hoy solo siguen en vuelo 19 biplazas, modernizados al estándar F-5M con cabina y aviónica nuevas. Con ellos el Ala 23 forma a todos los pilotos de caza del Ejército del Aire. El Hürjet los sustituirá desde 2028.",
+    description: "Biplaza supersónico que CASA fabricó bajo licencia de Northrop. Llegó a Talavera la Real el 12 de noviembre de 1970 para sustituir al T-33 y al F-86 Sabre. Es la última modernización del biplaza SF-5B: en 2000 IAI y EADS-CASA renovaron la cabina y la aviónica. Hoy siguen en vuelo 19. Con ellos el Ala 23 forma a todos los pilotos de caza del Ejército del Aire. El Hürjet los sustituirá desde 2028.",
     specsNote: "Datos del F-5B biplaza, la célula sobre la que se hizo la modernización F-5M.",
     specs: {
       "Envergadura": "7,70 m",
@@ -385,19 +726,49 @@ const aircraftData = [
     }
   },
   {
-    id: "superpuma",
-    name: "Aérospatiale AS332 Super Puma (HD.21)",
-    role: "Helicóptero SAR y CSAR",
-    type: "helisar",
-    fleet: 6,
-    onOrder: 0,
-    unit: "Esc. 801 (Palma), 802 (Gando) y 803 (Cuatro Vientos)",
-    status: "Retiro progresivo (NH90 y H175M)",
-    badge: "retire",
-    image: "img/superpuma.jpg",
-    description: "Helicóptero medio que llegó al Ejército del Aire en diciembre de 1982 y fue durante cuatro décadas la base de su flota de búsqueda y salvamento. En España han volado seis versiones de la familia: AS332B, B1, C, C1e (H215), M1 y AS532UL Cougar, repartidas entre el Ejército del Aire y las FAMET del Ejército de Tierra. Los B/B1 del 803 Escuadrón hicieron más de 1.200 evacuaciones médicas en Afganistán entre 2005 y 2013. Los NH90 y H175M los irán sustituyendo.",
-    specsNote: "Datos del AS332B1 de rescate en combate. Las diferencias de cada versión están abajo, en «Variantes».",
-    specs: {
+    "id": "as332b",
+    "name": "Aérospatiale AS332B Super Puma (HD.21)",
+    "role": "Helicóptero SAR y CSAR",
+    "type": "helisar",
+    "badge": "retire",
+    "fleet": null,
+    "fleetNote": "10 recibidos; 5 perdidos en accidentes y varios retirados en la Maestranza de Cuatro Vientos",
+    "status": "Retiro progresivo (NH90)",
+    "service": "1982–actualidad",
+    "unit": "801 (Palma), 802 (Gando) y 803 (Cuatro Vientos) Escuadrones",
+    "totalReceived": 10,
+    "image": "img/as332b.webp",
+    "imageCredit": "https://www.aviationcorner.net/",
+    "description": "Primera versión militar del Super Puma y la primera que recibió España: los cuatro primeros en diciembre de 1982 y el resto en 1983 (HD.21-1 a HD.21-10). Formaron la flota SAR de los tres escuadrones y el núcleo CSAR del 803. Cinco se perdieron en accidentes (1985 en Alcudia, 1992 en Canarias, 2007 en Afganistán, 2014 frente a Gran Canaria y 2015 entre Gando y Dakar).",
+    "specsNote": "Datos del AS332B, fuselaje corto.",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A (≈ 1.330 kW cada uno)",
+      "Fuselaje": "Corto",
+      "Capacidad": "21 soldados"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0
+  },
+  {
+    "id": "as332b1",
+    "name": "Aérospatiale AS332B1 Super Puma (HD.21 / HT.21)",
+    "role": "Helicóptero CSAR y operaciones especiales",
+    "type": "helisar",
+    "badge": "retire",
+    "fleet": null,
+    "fleetNote": "4 recibidos; el HD.21-12 no volvió a volar tras dañarse en 2012",
+    "status": "Retiro progresivo (NH90)",
+    "service": "Años 80–actualidad",
+    "unit": "803 Escuadrón (Cuatro Vientos)",
+    "totalReceived": 4,
+    "image": "img/as332b1.webp",
+    "imageCredit": "Fernando Herreros Hidalgo",
+    "description": "Mismo fuselaje que el AS332B pero con el motor Makila 1A1, más potente (HD.21-11, HD.21-12, HT.21-01 y HT.21-02). Se dedican al rescate en combate (CSAR) y a operaciones especiales en el 803 Escuadrón, y fueron los que desplegaron en Afganistán, donde hicieron más de 1.200 evacuaciones médicas entre 2005 y 2013. El HD.21-12 quedó dañado en 2012 al aterrizar de noche allí y no volvió a volar.",
+    "specsNote": "Datos del AS332B1 de rescate en combate.",
+    "specs": {
       "Diámetro del rotor": "15,60 m",
       "Peso máx. despegue": "8.600 kg",
       "Motores": "2 × Turbomeca Makila 1A1 (1.400 kW cada uno)",
@@ -405,100 +776,136 @@ const aircraftData = [
       "Capacidad": "21 soldados",
       "Equipo": "Radio táctica V/UHF ARC-210, teléfono por satélite Iridium"
     },
-    // Fuselaje corto: B, B1, C, C1e. Fuselaje largo (+0,76 m): M1 y AS532UL.
-    variants: [
-      {
-        name: "AS332B",
-        image: "img/variantes/aerospatialeas332bsuperpuma.webp",
-        imageCredit: "https://www.aviationcorner.net/",
-        designation: "HD.21",
-        branch: "Ejército del Aire",
-        years: "1982 – hoy",
-        count: "10 (HD.21-1 a HD.21-10)",
-        units: "801 (Palma), 802 (Gando) y 803 (Cuatro Vientos) Escuadrones",
-        engine: "2 × Turbomeca Makila 1A (≈1.330 kW)",
-        fuselage: "Corto · 21 soldados",
-        desc: "Primera versión militar del Super Puma y la primera que recibió España: los cuatro primeros en diciembre de 1982 y el resto en 1983. Formaron la flota SAR de los tres escuadrones y el núcleo CSAR del 803. Cinco se perdieron en accidentes (1985 en Alcudia, 1992 en Canarias, 2007 en Afganistán, 2014 frente a Gran Canaria y 2015 entre Gando y Dakar), y varios están retirados en la Maestranza de Cuatro Vientos."
-      },
-      {
-        name: "AS332B1",
-        image: "img/variantes/aerospatialeas332b1superpumaea.webp",
-        imageCredit: "Fernando Herreros Hidalgo",
-        designation: "HD.21 y HT.21",
-        branch: "Ejército del Aire",
-        years: "Década de 1980 – hoy",
-        count: "4 (HD.21-11, HD.21-12, HT.21-01 y HT.21-02)",
-        units: "803 Escuadrón (Cuatro Vientos)",
-        engine: "2 × Turbomeca Makila 1A1 (1.400 kW)",
-        fuselage: "Corto · 21 soldados",
-        desc: "Mismo fuselaje que el B, pero con el motor Makila 1A1, más potente. Se dedican al rescate en combate (CSAR) y a operaciones especiales en el 803 Escuadrón, y fueron los que desplegaron en Afganistán. El HD.21-12 quedó dañado en 2012 al aterrizar de noche en Afganistán y no volvió a volar. Entre 2014 y 2016 el 803 usó además un B1 prestado por las FAMET (HU.21-09)."
-      },
-      {
-        name: "AS332C",
-        image: "img/variantes/superpuma-as332c.webp",
-        imageCredit: "",
-        designation: "HD.21",
-        branch: "Ejército del Aire",
-        years: "2017",
-        count: "1 (HD.21-15)",
-        units: "801 Escuadrón (Palma)",
-        engine: "2 × Turbomeca Makila 1A",
-        fuselage: "Corto",
-        desc: "Ejemplar usado que Francia donó cuando la Armée de l'Air retiró sus Super Puma. Se revisó y adaptó para SAR, pero hoy se guarda en la Maestranza de Cuatro Vientos como fuente de repuestos."
-      },
-      {
-        name: "AS332C1e (H215)",
-        image: "img/variantes/superpuma-as332c1e.webp",
-        imageCredit: "",
-        designation: "HD.21",
-        branch: "Ejército del Aire",
-        years: "2016 – hoy",
-        count: "6 (HD.21-16 a HD.21-21)",
-        units: "802 Escuadrón (Gando) y 801 Escuadrón (Palma)",
-        engine: "2 × Turbomeca Makila 1A1 (1.400 kW)",
-        fuselage: "Corto · cabina digital",
-        desc: "Versión modernizada que Airbus vende como H215. Trae pantallas multifunción, cabina compatible con gafas de visión nocturna, depósitos extra (hasta 560 km de alcance), flotadores de emergencia y grúa de rescate. Cuatro llegaron nuevos entre 2016 y 2018 tras recibir en Albacete los equipos de misión SAR del Ejército del Aire; el HD.21-19 es un ex francés incorporado en 2019 y el HD.21-20 se sumó en 2023. Cubren sobre todo el SAR de Canarias."
-      },
-      {
-        name: "AS332M1",
-        image: "img/variantes/superpuma-as332m1.webp",
-        imageCredit: "",
-        designation: "HT.21A",
-        branch: "Ejército del Aire",
-        years: "1994 – hoy",
-        count: "4 (HT.21A-1 a HT.21A-4)",
-        units: "402 Escuadrón (Cuatro Vientos)",
-        engine: "2 × Turbomeca Makila 1A1 (1.400 kW)",
-        fuselage: "Largo (+0,76 m) · cabina VIP",
-        desc: "Versión militar de fuselaje alargado, configurada para el transporte de la Casa Real, la Presidencia del Gobierno y otras autoridades del Estado. Los H175M los sustituirán a partir de 2028."
-      },
-      {
-        name: "AS532UL Cougar",
-        image: "img/variantes/cougar-as532ul-ea.webp",
-        imageCredit: "",
-        designation: "HT.27",
-        branch: "Ejército del Aire",
-        years: "Hoy en servicio",
-        count: "2 (HT.27-01 y HT.27-02)",
-        units: "402 Escuadrón (Cuatro Vientos)",
-        engine: "2 × Turbomeca Makila 1A1 (1.400 kW)",
-        fuselage: "Largo · cabina VIP",
-        desc: "Desde 1990 Aérospatiale vende los Super Puma militares con el nombre AS532 Cougar; UL significa versión de transporte sin armar (U) y fuselaje largo (L). Iban a ser los HT.21A-5 y HT.21A-6 y acabaron matriculados HT.27. Vuelan junto a los M1 en el transporte de autoridades y también los relevará el H175M."
-      },
-      {
-        name: "AS332B / B1",
-        image: "img/variantes/aerospatialeas332b1superpumafamet.webp",
-        imageCredit: "F. Javier Chao",
-        designation: "HT.21, hoy HU.21",
-        branch: "Ejército de Tierra (FAMET)",
-        years: "1985 – hoy",
-        count: "18 recibidos · unos 15–16 en servicio",
-        units: "BHELMA IV (El Copero), Colmenar Viejo y BHELMA VI (Tenerife)",
-        engine: "2 × Turbomeca Makila 1A / 1A1",
-        fuselage: "Corto · 21 soldados",
-        desc: "Helicópteros de maniobra y transporte del Ejército de Tierra (indicativos ET-501 en adelante). Se matricularon HT.21 y después pasaron a HU.21. Desde 2010 van sustituyendo a los AB-212 del BHELMA VI en Canarias, a medida que el NH90 libera ejemplares en la península."
-      }
-    ]
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0
+  },
+  {
+    "id": "as332c",
+    "name": "Aérospatiale AS332C Super Puma (HD.21-15)",
+    "role": "Helicóptero SAR",
+    "type": "helisar",
+    "badge": "historic",
+    "status": "Almacenado como fuente de repuestos",
+    "service": "2017",
+    "unit": "801 Escuadrón (Palma)",
+    "totalReceived": 1,
+    "description": "Ejemplar usado que Francia donó cuando la Armée de l'Air retiró sus Super Puma. Se revisó y adaptó para SAR en el 801 Escuadrón, pero hoy se guarda en la Maestranza de Cuatro Vientos como fuente de repuestos.",
+    "specsNote": "Datos del AS332C, fuselaje corto.",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A",
+      "Fuselaje": "Corto"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/as332c.webp"
+  },
+  {
+    "id": "as332c1e",
+    "name": "Airbus AS332C1e Super Puma / H215 (HD.21)",
+    "role": "Helicóptero SAR",
+    "type": "helisar",
+    "badge": "active",
+    "fleet": 6,
+    "status": "En servicio",
+    "service": "2016–actualidad",
+    "unit": "802 Escuadrón (Gando) y 801 Escuadrón (Palma)",
+    "totalReceived": 6,
+    "description": "Versión modernizada que Airbus vende como H215 (HD.21-16 a HD.21-21). Trae pantallas multifunción, cabina compatible con gafas de visión nocturna, depósitos extra, flotadores de emergencia y grúa de rescate. Cuatro llegaron nuevos entre 2016 y 2018 tras recibir en Albacete los equipos de misión SAR; el HD.21-19 es un ex francés incorporado en 2019 y el HD.21-20 se sumó en 2023. Cubren sobre todo el SAR de Canarias.",
+    "specsNote": "Datos del AS332C1e (H215), fuselaje corto con cabina digital.",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A1 (1.400 kW cada uno)",
+      "Fuselaje": "Corto · cabina digital",
+      "Alcance": "Hasta 560 km con depósitos extra",
+      "Equipo": "Grúa de rescate, flotadores de emergencia, cabina NVG"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0,
+    "image": "img/as332c1e.webp"
+  },
+  {
+    "id": "as332m1",
+    "name": "Aérospatiale AS332M1 Super Puma (HT.21A)",
+    "role": "Transporte de autoridades",
+    "type": "helivip",
+    "badge": "retire",
+    "fleet": 4,
+    "status": "Lo sustituirá el H175M desde 2028",
+    "service": "1994–actualidad",
+    "unit": "402 Escuadrón (Cuatro Vientos)",
+    "totalReceived": 4,
+    "description": "Versión militar de fuselaje alargado (HT.21A-1 a HT.21A-4), configurada para el transporte de la Casa Real, la Presidencia del Gobierno y otras autoridades del Estado. Los H175M lo sustituirán a partir de 2028.",
+    "specsNote": "Datos del AS332M1, fuselaje largo (+0,76 m).",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A1 (1.400 kW cada uno)",
+      "Fuselaje": "Largo (+0,76 m) · cabina VIP"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0,
+    "image": "img/as332m1.webp"
+  },
+  {
+    "id": "as532ul",
+    "name": "Eurocopter AS532UL Cougar (HT.27)",
+    "role": "Transporte de autoridades",
+    "type": "helivip",
+    "badge": "retire",
+    "fleet": 2,
+    "status": "Lo sustituirá el H175M desde 2028",
+    "service": "En servicio",
+    "unit": "402 Escuadrón (Cuatro Vientos)",
+    "totalReceived": 2,
+    "description": "Desde 1990 Aérospatiale vende los Super Puma militares con el nombre AS532 Cougar; UL significa versión de transporte sin armar (U) y fuselaje largo (L). Iban a ser los HT.21A-5 y HT.21A-6 y acabaron matriculados HT.27-01 y HT.27-02. Vuelan junto a los AS332M1 en el transporte de autoridades y también los relevará el H175M.",
+    "specsNote": "Datos del AS532UL, fuselaje largo.",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A1 (1.400 kW cada uno)",
+      "Fuselaje": "Largo · cabina VIP"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0,
+    "image": "img/as532ul.webp"
+  },
+  {
+    "id": "as332famet",
+    "name": "Aérospatiale AS332B / B1 Super Puma FAMET (HU.21)",
+    "role": "Helicóptero de maniobra y transporte",
+    "type": "helitransporte",
+    "badge": "active",
+    "fleet": 15,
+    "fleetNote": "18 recibidos; unos 15–16 en servicio",
+    "branch": "Tierra",
+    "status": "En servicio",
+    "service": "1985–actualidad",
+    "unit": "BHELMA IV (El Copero), Colmenar Viejo y BHELMA VI (Tenerife)",
+    "totalReceived": 18,
+    "image": "img/as332famet.webp",
+    "imageCredit": "F. Javier Chao",
+    "description": "Helicópteros de maniobra y transporte del Ejército de Tierra (indicativos ET-501 en adelante). Se matricularon HT.21 y después pasaron a HU.21. Desde 2010 van sustituyendo a los AB-212 del BHELMA VI en Canarias, a medida que el NH90 libera ejemplares en la península.",
+    "specsNote": "Datos de los AS332B y B1 de las FAMET, fuselaje corto.",
+    "specs": {
+      "Diámetro del rotor": "15,60 m",
+      "Motores": "2 × Turbomeca Makila 1A / 1A1",
+      "Fuselaje": "Corto",
+      "Capacidad": "21 soldados"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma"
+    ],
+    "onOrder": 0
   },
   {
     id: "s76",

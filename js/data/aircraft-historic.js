@@ -59,27 +59,144 @@ aircraftData.push(
 
   // ===================== CAZA Y ATAQUE =====================
   {
-    id: "buchon",
-    name: "Hispano HA-1112-M1L «Buchón» (C.4K)",
-    role: "Caza y ataque",
-    type: "caza",
-    fleet: 0,
-    onOrder: 0,
-    service: "1954–1965",
-    unit: "Escuadrones de caza y ataque de Tablada y Morón",
-    status: "Retirado en 1965",
-    badge: "historic",
-    image: "img/buchon.webp",
-    description: "Célula del Messerschmitt Bf 109G con motor Rolls-Royce Merlin, el último caza de pistón producido en serie en Europa. El abultado carenado inferior le valió el apodo de «Buchón». Muchos volaron después en la película «La batalla de Inglaterra».",
-    specsNote: "Datos aproximados del HA-1112-M1L.",
-    specs: {
-      "Envergadura": "9,90 m",
+    "type": "caza",
+    "badge": "historic",
+    "id": "ha1109j1l",
+    "name": "Hispano Aviación HA-1109-J1L",
+    "role": "Caza (preserie)",
+    "status": "Convertido a HA-1112-K1L",
+    "service": "1945–1951",
+    "unit": "Hispano Aviación (Sevilla)",
+    "totalReceived": 25,
+    "description": "Primera versión española del Messerschmitt Bf 109G-2: 25 células de producción alemana a las que se montó el motor Hispano-Suiza 12Z-89 en lugar del Daimler-Benz DB 605A, con hélices VDM o Escher-Wyss. El primero voló el 2 de marzo de 1945. No llegó a usarse operativamente; desde 1951 las 25 células se convirtieron en HA-1112-K1L «Tripala».",
+    "specsNote": "Datos del HA-1109-J1L con motor Hispano-Suiza 12Z-89.",
+    "specs": {
+      "Tripulación": "1",
+      "Motor": "Hispano-Suiza 12Z-89",
+      "Hélice": "VDM o Escher-Wyss"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://en.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://aama.es/wp-content/uploads/2026/03/h3-11-buchon-y-tripala-comp.pdf",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/actividades/pieza/2T2020.pdf"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ha1109j1l.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "ha1112k1l",
+    "name": "Hispano Aviación HA-1112-K1L «Tripala» (C.4J)",
+    "role": "Caza",
+    "status": "Retirado",
+    "service": "1951–1965",
+    "unit": "Ejército del Aire",
+    "totalReceived": 65,
+    "description": "Versión armada con el motor Hispano-Suiza 12Z-17 y una hélice tripala de Havilland Hydromatic, que le dio el apodo de «Tripala». Apareció en mayo de 1951. De una serie prevista de 200 solo se fabricaron 40 nuevos, a los que se sumaron los 25 HA-1109-J1L convertidos: 65 en total, con la designación militar C.4J. Como el timón no se cambió y el motor giraba al revés que el alemán, el despegue tendía a irse a la derecha. El Museo de Aeronáutica y Astronáutica conserva un ejemplar.",
+    "specsNote": "Datos del HA-1112-K1L.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "8,49 m",
+      "Motor": "Hispano-Suiza 12Z-17 (≈ 1.300 CV)",
+      "Hélice": "de Havilland Hydromatic tripala",
+      "Armamento": "2 cañones Hispano HS-404 de 20 mm y cohetes de 80 mm"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://en.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://aama.es/wp-content/uploads/2026/03/h3-11-buchon-y-tripala-comp.pdf",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/actividades/pieza/2T2020.pdf",
+      "http://fdra-aereo.blogspot.com/2024/03/caza-hispano-aviacion-ha-1109-y-ha-1112.html"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ha1112k1l.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "buchon",
+    "name": "Hispano Aviación HA-1112-M1L «Buchón» (C.4K)",
+    "role": "Caza y ataque al suelo",
+    "status": "Retirado el 27 de diciembre de 1965",
+    "service": "1957–1965",
+    "unit": "71 Escuadrón Táctico y 471 Escuadrón",
+    "totalReceived": 172,
+    "description": "Versión final, con célula del Bf 109G y motor Rolls-Royce Merlin 500-45, el último caza de pistón fabricado en serie en Europa. El abultado carenado inferior del motor le valió el apodo de «Buchón». Se fabricaron 172 entre 1954 y 1958, algunos remotorizando «Tripalas». Entró en servicio en 1957 en el 71 Escuadrón Táctico, combatió como avión de ataque al suelo en la guerra de Ifni (1957-1958) y voló hasta 1965. Muchos aparecieron después en la película «La batalla de Inglaterra».",
+    "specsNote": "Datos del HA-1112-M1L.",
+    "specs": {
+      "Tripulación": "1",
       "Longitud": "9,00 m",
+      "Envergadura": "9,90 m",
       "Motor": "Rolls-Royce Merlin 500-45 (1.600 CV)",
       "Velocidad máxima": "≈ 670 km/h",
-      "Armamento": "2 cañones Hispano de 20 mm y cohetes de 80 mm",
-      "Tripulación": "1"
-    }
+      "Armamento": "2 cañones Hispano HS-404/408 de 20 mm y cohetes de 80 mm"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://en.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://aama.es/wp-content/uploads/2026/03/h3-11-buchon-y-tripala-comp.pdf",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/actividades/pieza/2T2020.pdf",
+      "https://www.defensa.com/espana/museo-aire-madrid-acoge-presentacion-asociacion-cultural-buchon"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/buchon.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "ha1110k1l",
+    "name": "Hispano Aviación HA-1110-K1L",
+    "role": "Entrenador biplaza",
+    "status": "Convertido después a HA-1112-M4L",
+    "service": "años 50",
+    "unit": "Ejército del Aire",
+    "description": "Versión biplaza de entrenamiento con la cabina alargada para dos tripulantes en tándem y el motor Hispano-Suiza del «Tripala». Según la mayoría de las fuentes se construyó uno, que se usó operativamente; otras hablan de dos prototipos. Después se remotorizó con un Merlin y pasó a ser un HA-1112-M4L.",
+    "specsNote": "Datos del HA-1110-K1L con motor Hispano-Suiza.",
+    "specs": {
+      "Tripulación": "2 (en tándem)",
+      "Motor": "Hispano-Suiza 12Z"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://en.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://aama.es/wp-content/uploads/2026/03/h3-11-buchon-y-tripala-comp.pdf",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/actividades/pieza/2T2020.pdf",
+      "https://www.secretprojects.co.uk/goto/post?id=530430"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ha1110k1l.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "ha1112m4l",
+    "name": "Hispano Aviación HA-1112-M4L",
+    "role": "Entrenador biplaza",
+    "status": "Retirado",
+    "service": "años 50–1965",
+    "unit": "471 Escuadrón",
+    "description": "Entrenador biplaza con motor Rolls-Royce Merlin, el equivalente de dos plazas del «Buchón». Se construyó uno y se convirtió otro a partir del HA-1110-K1L. Se usaron en la instrucción de los pilotos del Buchón en el 471 Escuadrón.",
+    "specsNote": "Datos del HA-1112-M4L con motor Merlin.",
+    "specs": {
+      "Tripulación": "2 (en tándem)",
+      "Motor": "Rolls-Royce Merlin 500-45 (1.600 CV)"
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://en.wikipedia.org/wiki/Hispano_Aviaci%C3%B3n_HA-1112",
+      "https://aama.es/wp-content/uploads/2026/03/h3-11-buchon-y-tripala-comp.pdf",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/museodelaire/actividades/pieza/2T2020.pdf",
+      "https://warmachinesdrawn.blogspot.com/2018/09/hispano-aviacion-ha-1110-ha-1111.html"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/ha1112m4l.webp"
   },
   {
     id: "superSaeta",
@@ -128,27 +245,308 @@ aircraftData.push(
     }
   },
   {
-    id: "mirageF1",
-    name: "Dassault Mirage F1 (C.14)",
-    role: "Interceptor y caza",
-    type: "caza",
-    fleet: 0,
-    onOrder: 0,
-    service: "1975–2013",
-    unit: "Ala 14 (Albacete), Ala 46 (Gando) y Ala 11 (Manises)",
-    status: "Retirado en 2013",
-    badge: "historic",
-    image: "img/miragef1.webp",
-    description: "Sucesor del Mirage III con ala en flecha, interceptor rápido y de gran autonomía. España llegó a operar más de noventa, incluidos ejemplares de segunda mano de Qatar y Francia. Modernizados como F1M, el Eurofighter los sustituyó en Albacete.",
-    specsNote: "Datos aproximados del Mirage F1.",
-    specs: {
-      "Envergadura": "8,40 m",
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1ce",
+    "name": "Dassault Mirage F1CE (C.14A)",
+    "role": "Interceptor monoplaza",
+    "status": "Modernizado a F1M",
+    "service": "1975–años 90",
+    "unit": "Ala 14 (Albacete)",
+    "totalReceived": 45,
+    "description": "Versión de exportación para España del Mirage F1C, el interceptor francés que sucedió al Mirage III. Los primeros 15 llegaron a la Base Aérea de Los Llanos (Albacete) el 18 de junio de 1975, procedentes de Mont de Marsan, y con ellos se formó el Ala 14. Se recibieron 45 en total. Llevaban el radar Cyrano IV y 4.300 litros de combustible interno. La mayoría pasaron después al estándar F1M.",
+    "specsNote": "Datos del F1CE (configuración F1C).",
+    "specs": {
+      "Tripulación": "1",
       "Longitud": "15,30 m",
-      "Motor": "SNECMA Atar 9K-50 con poscombustión",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
       "Velocidad máxima": "Mach 2,2",
-      "Armamento": "2 cañones DEFA de 30 mm, misiles Super 530 y AIM-9",
-      "Tripulación": "1"
-    }
+      "Techo de servicio": "20.000 m",
+      "Peso vacío": "7.400 kg",
+      "Peso máx. despegue": "16.200 kg",
+      "Combustible interno": "4.300 l",
+      "Armamento": "2 cañones DEFA 553 de 30 mm; misiles Matra Super 530 y AIM-9 Sidewinder"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm",
+      "https://ejercitodelaireydelespacio.defensa.gob.es/EA/ejercitodelaire/es/Actualidad/Noticias/Noticia/89eb371d-4c30-11f0-9e08-005056a2cb59/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1ce.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1be",
+    "name": "Dassault Mirage F1BE (CE.14A)",
+    "role": "Biplaza de entrenamiento",
+    "status": "Modernizado parcialmente (F1BM)",
+    "service": "1980–años 90",
+    "unit": "Ala 14 (Albacete)",
+    "totalReceived": 6,
+    "description": "Versión biplaza de entrenamiento del F1 para España. Los seis F1BE (CE.14-26 a CE.14-31) se entregaron entre noviembre de 1980 y noviembre de 1981, con el tercer lote. La segunda cabina alarga el avión unos 30 cm respecto al F1CE y le resta 450 litros de combustible. Más tarde recibieron una modernización parcial.",
+    "specsNote": "Datos del F1BE: célula del F1C alargada unos 30 cm por la segunda cabina.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "≈ 15,60 m (unos 30 cm más que el F1CE)",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m",
+      "Combustible interno": "≈ 3.850 l (450 l menos que el F1CE)"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm",
+      "https://www.taringa.net/+militares_en_t/los-mirage-f1-espanoles-hasta-el-f-1m-actual_16gl5c"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1be.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1ee",
+    "name": "Dassault Mirage F1EE (C.14B)",
+    "role": "Caza polivalente monoplaza",
+    "status": "Modernizado a F1M",
+    "service": "1982–años 90",
+    "unit": "462 Escuadrón, Ala 46 (Gando)",
+    "totalReceived": 22,
+    "description": "Versión más avanzada del F1 para España, de la familia F1E. Los 22 F1EE (C.14B-52 a C.14B-73) se entregaron entre febrero de 1982 y abril de 1983 y se destinaron al 462 Escuadrón de Gando. Llegaron con plataforma inercial SAGEM-Kearfott, HUD, radar Cyrano IV digital y pértiga fija de reabastecimiento en vuelo. Por el espacio del inercial llevaban 200 litros menos de combustible que el F1CE. Después se modernizaron a F1M.",
+    "specsNote": "Datos del F1EE.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "15,30 m",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m",
+      "Combustible interno": "4.100 l",
+      "Equipo": "Inercial SAGEM-Kearfott, HUD, pértiga fija de reabastecimiento",
+      "Armamento": "2 cañones DEFA 553 de 30 mm; misiles aire-aire"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm",
+      "https://gacetaeronautica.com/gaceta/wp-101/?p=5852",
+      "https://maquetas.mforos.com/2065625/13019553-sobre-los-mirage-f-1-espanoles/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1ee.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1eda",
+    "name": "Dassault Mirage F1EDA ex-Catar (C.14C)",
+    "role": "Caza polivalente monoplaza",
+    "status": "Retirado en 2002 (no modernizado)",
+    "service": "1994–2002",
+    "unit": "Ala 11 (Manises) · después Ala 14 (Albacete)",
+    "totalReceived": 11,
+    "description": "Monoplazas F1EDA comprados de segunda mano a la Fuerza Aérea de Catar (C.14-74 a C.14-84) para suplir las pérdidas de la flota y sustituir a los Mirage III del Ala 11 en Manises. Volaron en el Ala 11 hasta el cierre de la base de Manises y después en Los Llanos. Como su modernización resultaba demasiado cara, no pasaron al estándar F1M: se retiraron en 2002 y algunos se canibalizaron para repuestos.",
+    "specsNote": "Datos del F1EDA (familia F1E de exportación).",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "15,30 m",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m",
+      "Armamento": "2 cañones DEFA 553 de 30 mm; misiles aire-aire"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1eda.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1dda",
+    "name": "Dassault Mirage F1DDA ex-Catar (CE.14C)",
+    "role": "Biplaza de entrenamiento",
+    "status": "Retirado en 2002 (no modernizado)",
+    "service": "1994–2002",
+    "unit": "Ala 11 (Manises) · después Ala 14 (Albacete)",
+    "totalReceived": 2,
+    "description": "Los dos biplazas (CE.14-85 y CE.14-86) que llegaron con los F1EDA de Catar. Sirvieron para la instrucción en el Ala 11 y siguieron la misma suerte que los monoplazas cataríes: no se modernizaron y se retiraron en 2002.",
+    "specsNote": "Datos del F1DDA, biplaza de exportación para Catar.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1dda.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1c",
+    "name": "Dassault Mirage F1C ex-Armée de l'Air (C.14A)",
+    "role": "Interceptor monoplaza",
+    "status": "Modernizado a F1M",
+    "service": "1994–años 2000",
+    "unit": "Ala 14 (Albacete)",
+    "totalReceived": 4,
+    "description": "Cuatro F1C excedentes de la Fuerza Aérea francesa (C.14-88 a C.14-91), entregados entre 1994 y 1995 para cubrir la falta de aviones. Eran los Mirage F1 más antiguos del Ejército del Aire, pero sí entraron en el programa de modernización y pasaron al estándar F1M.",
+    "specsNote": "Datos del F1C francés.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "15,30 m",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m",
+      "Armamento": "2 cañones DEFA 553 de 30 mm; misiles aire-aire"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm",
+      "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_del_Aire_y_del_Espacio_(Espa%C3%B1a)"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1c.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1b",
+    "name": "Dassault Mirage F1B ex-Armée de l'Air (CE.14A)",
+    "role": "Biplaza de entrenamiento",
+    "status": "Retirado con la flota F1",
+    "service": "1994–años 2000",
+    "unit": "Ala 14 (Albacete)",
+    "totalReceived": 1,
+    "description": "Un biplaza F1B excedente de la Fuerza Aérea francesa (CE.14-87, código 14-73), entregado junto a los cuatro F1C entre 1994 y 1995.",
+    "specsNote": "Datos del F1B francés.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1b.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1m",
+    "name": "Dassault Mirage F1M",
+    "role": "Caza polivalente monoplaza (modernizado)",
+    "status": "Retirado el 30 de diciembre de 2013",
+    "service": "1996–2013",
+    "unit": "Ala 14 (Albacete)",
+    "description": "Modernización de los F1CE, F1EE y F1C españoles, aprobada por el Consejo de Ministros el 30 de junio de 1995 y terminada a finales de 2001. Incorporó, entre otros equipos, ordenador de misión digital, un sistema inercial láser y cámara de vídeo para el análisis de las misiones, y convirtió al interceptor en un avión multirrol. Se convirtieron 51 monoplazas. El Ala 14 voló el F1 hasta el 30 de diciembre de 2013, cuando lo relevó el Eurofighter.",
+    "specsNote": "Célula y motor del F1 de origen; cambian la aviónica y el armamento.",
+    "specs": {
+      "Tripulación": "1",
+      "Longitud": "15,30 m",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m",
+      "Equipo": "Ordenador de misión digital, inercial láser, cámara de vídeo",
+      "Armamento": "2 cañones DEFA 553 de 30 mm; misiles aire-aire y armamento aire-suelo"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm",
+      "https://www.microsiervos.com/archivo/aerotrastorno/cazas-ejercito-aire-espaniol-mirage-f1.html",
+      "https://www.gacetaeronautica.com/gaceta/wp-101/?p=1418"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1m.webp"
+  },
+  {
+    "type": "caza",
+    "badge": "historic",
+    "id": "miragef1bm",
+    "name": "Dassault Mirage F1BM",
+    "role": "Biplaza de entrenamiento (modernizado)",
+    "status": "Retirado con la flota F1",
+    "service": "años 2000–2013",
+    "unit": "Ala 14 (Albacete)",
+    "totalReceived": 4,
+    "description": "Los biplazas españoles solo se modernizaron en parte dentro del programa F1M: cuatro pasaron por él, conservando buena parte de sus equipos originales. Sirvieron para formar a los pilotos del F1M hasta la retirada del modelo en 2013.",
+    "specsNote": "Datos del biplaza F1BE de origen.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "≈ 15,60 m",
+      "Envergadura": "8,40 m",
+      "Altura": "4,50 m",
+      "Motor": "SNECMA Atar 9K-50 (70,2 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,2",
+      "Techo de servicio": "20.000 m"
+    },
+    "sources": [
+      "https://www.defensa.com/ayer-noticia/los-mirage-f1-de-los-llanos",
+      "https://www.defensa.com/reportajes/llanos-casa-ultimos-mirage-espanoles",
+      "https://aama.es/wp-content/uploads/2026/09/pc05-f-1.pdf",
+      "https://es.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "https://www.targeta.co.uk/albacete.htm"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/miragef1bm.webp"
   },
 
   // ===================== VIGILANCIA =====================
@@ -175,50 +573,269 @@ aircraftData.push(
     }
   },
   {
-    id: "p3orion",
-    name: "Lockheed P-3 Orion (P.3)",
-    role: "Patrulla marítima y antisubmarina",
-    type: "patrulla",
-    fleet: 0,
-    onOrder: 0,
-    service: "1973–2022",
-    unit: "Grupo 22 (Morón)",
-    status: "Retirado en 2022",
-    badge: "historic",
-    image: "img/p3orion.webp",
-    description: "Cuatrimotor de patrulla marítima y lucha antisubmarina. Durante casi medio siglo vigiló el Atlántico y el Mediterráneo y participó en la operación Atalanta contra la piratería en el Índico. Su retirada dejó al Ejército del Aire sin capacidad antisubmarina hasta la llegada del C295 MPA.",
-    specsNote: "Datos aproximados del P-3 modernizado (P-3M).",
-    specs: {
-      "Envergadura": "30,37 m",
+    "id": "p3a",
+    "name": "Lockheed P-3A Orion (P.3A)",
+    "role": "Patrulla marítima y lucha antisubmarina",
+    "type": "patrulla",
+    "badge": "historic",
+    "status": "Retirado en 2017",
+    "service": "1973–2017",
+    "unit": "221 Escuadrón (Jerez) · después Grupo 22, Ala 11 (Morón)",
+    "totalReceived": 3,
+    "description": "Primera versión del Orion. España compró tres P-3A a Estados Unidos en 1973 y desde finales de 1978 alquiló otros cuatro, devueltos cuando llegaron los P-3B noruegos. En 1977 se perdió uno en un accidente en el que murieron sus 13 tripulantes. Al cerrar la base de Jerez en 1992, los Orion pasaron a Morón. El último, el P.3A-01, hizo su último vuelo el 14 de noviembre de 2017 rumbo al Museo de Aeronáutica y Astronáutica.",
+    "specsNote": "Datos del P-3A.",
+    "specs": {
+      "Tripulación": "Hasta 11",
       "Longitud": "35,61 m",
-      "Motores": "4 × Allison T56",
-      "Velocidad máxima": "≈ 760 km/h",
-      "Armamento": "Torpedos, cargas de profundidad y sonoboyas",
-      "Tripulación": "Hasta 11"
-    }
+      "Envergadura": "30,37 m",
+      "Altura": "10,27 m",
+      "Motores": "4 × Allison T56-A-10W",
+      "Armamento": "Torpedos, cargas de profundidad y sonoboyas"
+    },
+    "sources": [
+      "https://aeronavesmilitaresespanolas.com/p-3-orion-ejercito-del-aire/",
+      "https://www.key.aero/es/article/espana-se-enfrenta-un-largo-vacio-de-capacidades-tras-la-retirada-del-p-3m-orion",
+      "https://alejandro-8.blogspot.com/2023/03/analisis-de-horas-de-vuelo-de-la-flota.html",
+      "https://en.wikipedia.org/wiki/List_of_Lockheed_P-3_Orion_variants",
+      "https://www.aerotendencias.com/aviacion-militar-c/41801-el-ejercito-del-aire-da-de-baja-al-ultimo-p-3-orion-en-servicio-desde-1972/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/p3a.webp"
+  },
+  {
+    "id": "p3b",
+    "name": "Lockheed P-3B Orion (P.3B)",
+    "role": "Patrulla marítima y lucha antisubmarina",
+    "type": "patrulla",
+    "badge": "historic",
+    "status": "Modernizado a P-3M",
+    "service": "1988–años 2000",
+    "unit": "221 Escuadrón · Grupo 22, Ala 11 (Morón)",
+    "totalReceived": 5,
+    "description": "En noviembre de 1988 España compró cinco P-3B de segunda mano a la Real Fuerza Aérea Noruega para completar la flota de P-3A. El P-3B es la segunda versión de serie del Orion, con motores T56-A-14 más potentes y equipos de detección submarina mejorados. La mayoría se modernizaron después al estándar P-3M.",
+    "specsNote": "Datos del P-3B.",
+    "specs": {
+      "Tripulación": "Hasta 11",
+      "Longitud": "35,61 m",
+      "Envergadura": "30,37 m",
+      "Altura": "10,27 m",
+      "Motores": "4 × Allison T56-A-14",
+      "Armamento": "Torpedos, cargas de profundidad y sonoboyas"
+    },
+    "sources": [
+      "https://aeronavesmilitaresespanolas.com/p-3-orion-ejercito-del-aire/",
+      "https://www.key.aero/es/article/espana-se-enfrenta-un-largo-vacio-de-capacidades-tras-la-retirada-del-p-3m-orion",
+      "https://alejandro-8.blogspot.com/2023/03/analisis-de-horas-de-vuelo-de-la-flota.html",
+      "https://en.wikipedia.org/wiki/List_of_Lockheed_P-3_Orion_variants",
+      "https://es.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/p3b.webp"
+  },
+  {
+    "id": "p3orion",
+    "name": "Lockheed P-3M Orion (P.3M)",
+    "role": "Patrulla marítima y lucha antisubmarina",
+    "type": "patrulla",
+    "badge": "historic",
+    "status": "Retirado el 16 de diciembre de 2022",
+    "service": "años 2000–2022",
+    "unit": "221 Escuadrón · Grupo 22, Ala 11 (Morón)",
+    "description": "Modernización española de los P-3B (la M es de modernizado). Durante casi dos décadas fue el avión antisubmarino del Ejército del Aire y participó en la operación Atalanta contra la piratería en el Índico. El primero se retiró el 20 de enero de 2021, el segundo el 25 de abril de 2022 y el último, el P.3M-12 (22-35), el 16 de diciembre de 2022. Su retirada dejó al Ejército del Aire sin capacidad antisubmarina hasta la llegada del C295 MPA.",
+    "specsNote": "Datos del P-3M (célula P-3B modernizada).",
+    "specs": {
+      "Tripulación": "Hasta 11",
+      "Longitud": "35,61 m",
+      "Envergadura": "30,37 m",
+      "Altura": "10,27 m",
+      "Motores": "4 × Allison T56-A-14",
+      "Peso máx. despegue": "63.000 kg",
+      "Armamento": "Torpedos, cargas de profundidad y sonoboyas"
+    },
+    "sources": [
+      "https://aeronavesmilitaresespanolas.com/p-3-orion-ejercito-del-aire/",
+      "https://www.key.aero/es/article/espana-se-enfrenta-un-largo-vacio-de-capacidades-tras-la-retirada-del-p-3m-orion",
+      "https://alejandro-8.blogspot.com/2023/03/analisis-de-horas-de-vuelo-de-la-flota.html",
+      "https://en.wikipedia.org/wiki/List_of_Lockheed_P-3_Orion_variants"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/p3orion.webp"
   },
 
   // ===================== TRANSPORTE =====================
   {
-    id: "c130h",
-    name: "Lockheed C-130H Hercules (T.10)",
-    role: "Transporte táctico",
-    type: "transporte",
-    fleet: 0,
-    onOrder: 0,
-    service: "1973–2021",
-    unit: "Ala 31 (Zaragoza)",
-    status: "Retirado en 2021",
-    badge: "historic",
-    image: "img/c130h.webp",
-    description: "Durante casi medio siglo fue el puente aéreo de las misiones españolas en el exterior, de Bosnia a Afganistán, además de evacuaciones como la de Kabul en 2021, año de su retirada en favor del A400M. Algunos ejemplares eran cisternas KC-130H (TK.10).",
-    specsNote: "Datos aproximados del C-130H.",
-    specs: {
-      "Envergadura": "40,40 m",
-      "Longitud": "29,80 m",
-      "Motores": "4 × Allison T56-A-15",
-      "Velocidad máxima": "≈ 590 km/h",
-      "Tripulación": "5"
-    }
+    "id": "c130h",
+    "name": "Lockheed C-130H Hercules (T.10)",
+    "role": "Transporte táctico",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Retirado a finales de 2020",
+    "service": "1973–2020",
+    "unit": "301 Escuadrón · después 311 Escuadrón, Ala 31 (Zaragoza)",
+    "totalReceived": 7,
+    "description": "El primer C-130H, el T.10-01, llegó a la Base Aérea de Zaragoza el 18 de diciembre de 1973 para el recién creado 301 Escuadrón, origen del Ala 31. En 1976 se entregaron otros tres. Durante casi medio siglo fue el puente aéreo de las misiones españolas en el exterior. El Ala 31 lo despidió el 21 de diciembre de 2020 y voló hasta final de ese año, cuando lo sustituyó el A400M.",
+    "specsNote": "Datos del C-130H.",
+    "specs": {
+      "Tripulación": "5 (2 pilotos, navegante, mecánico de vuelo y jefe de carga)",
+      "Longitud": "29,79 m",
+      "Envergadura": "40,41 m",
+      "Altura": "11,66 m",
+      "Motores": "4 × Allison T56-A-15 (4.591 shp cada uno)",
+      "Peso máx. despegue": "70.305 kg",
+      "Capacidad": "92 soldados o 64 paracaidistas; 74 camillas"
+    },
+    "sources": [
+      "https://www.defensa.com/espana/ala-31-ejercito-aire-espacio",
+      "https://www.defensa.com/espana/adios-c-130-hercules-tras-47-anos-ejercito-aire",
+      "https://museoaeronautico.dgac.gob.cl/2020/12/24/73-ejercito-del-aire-de-espana-despide-a-sus-aviones-hercules-c-130/",
+      "https://es.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/c130h.webp"
+  },
+  {
+    "id": "kc130h",
+    "name": "Lockheed KC-130H Hercules (TK.10)",
+    "role": "Cisterna y transporte",
+    "type": "cisterna",
+    "badge": "historic",
+    "status": "Retirado a finales de 2020",
+    "service": "1976–2020",
+    "unit": "312 Escuadrón, Ala 31 (Zaragoza)",
+    "totalReceived": 5,
+    "description": "Versión cisterna del Hercules, con dos góndolas de manguera y cesta bajo las alas, que también podía hacer transporte. Los tres primeros llegaron a Zaragoza en enero de 1976 y la flota llegó a cinco. Repostaron en vuelo a los Mirage F1, Phantom y Hornet españoles durante más de cuatro décadas, hasta su retirada junto al resto de Hercules a finales de 2020.",
+    "specsNote": "Datos del KC-130H.",
+    "specs": {
+      "Tripulación": "5 o más (con operador de reabastecimiento)",
+      "Longitud": "29,79 m",
+      "Envergadura": "40,41 m",
+      "Altura": "11,66 m",
+      "Motores": "4 × Allison T56-A-15 (4.591 shp cada uno)",
+      "Reabastecimiento": "2 góndolas subalares de manguera y cesta"
+    },
+    "sources": [
+      "https://www.defensa.com/espana/ala-31-ejercito-aire-espacio",
+      "https://www.defensa.com/espana/adios-c-130-hercules-tras-47-anos-ejercito-aire",
+      "https://museoaeronautico.dgac.gob.cl/2020/12/24/73-ejercito-del-aire-de-espana-despide-a-sus-aviones-hercules-c-130/",
+      "https://es.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+      "https://www.gacetaeronautica.com/gaceta/wp-101/ejercito-del-aire-bodas-de-oro-del-ala-31/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/kc130h.webp"
+  },
+  {
+    "id": "c130h30",
+    "name": "Lockheed C-130H-30 Hercules (TL.10)",
+    "role": "Transporte táctico (fuselaje largo)",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Retirado a finales de 2020",
+    "service": "1988–2020",
+    "unit": "311 Escuadrón, Ala 31 (Zaragoza)",
+    "totalReceived": 1,
+    "description": "Versión alargada del C-130H. España incorporó uno en 1988, el TL.10-01, para sustituir a un Hercules perdido en un accidente en 1980. Voló en el 311 Escuadrón junto a los C-130H hasta la retirada de la flota a finales de 2020.",
+    "specsNote": "Datos del C-130H-30 (fuselaje 4,57 m más largo que el C-130H).",
+    "specs": {
+      "Tripulación": "5",
+      "Longitud": "34,37 m",
+      "Envergadura": "40,41 m",
+      "Altura": "11,66 m",
+      "Motores": "4 × Allison T56-A-15 (4.591 shp cada uno)",
+      "Capacidad": "128 soldados o 92 paracaidistas"
+    },
+    "sources": [
+      "https://www.defensa.com/espana/ala-31-ejercito-aire-espacio",
+      "https://www.defensa.com/espana/adios-c-130-hercules-tras-47-anos-ejercito-aire",
+      "https://museoaeronautico.dgac.gob.cl/2020/12/24/73-ejercito-del-aire-de-espana-despide-a-sus-aviones-hercules-c-130/",
+      "https://es.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+  {
+    "id": "cn235t19a",
+    "name": "CASA CN-235-10M (T.19A)",
+    "role": "Transporte de autoridades",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Convertidos a TR.19A en 2007-2008",
+    "service": "1989–2007",
+    "unit": "Ala 35 (Getafe)",
+    "totalReceived": 2,
+    "description": "Los dos primeros CN235 del Ejército del Aire fueron de la serie 10 (CN-235-10M) y se configuraron para transporte de autoridades con la designación T.19A. El TR19A-01 se entregó al Ala 35 en 1989. Hacia 2007-2008 ambos se transformaron para fotografía aérea y pasaron a ser TR.19A.",
+    "specsNote": "Datos del CN-235 serie 10.",
+    "specs": {
+      "Tripulación": "2 pilotos y tripulación de cabina",
+      "Envergadura": "25,81 m",
+      "Motores": "2 × General Electric CT7-7A"
+    },
+    "sources": [
+      "https://aeronavesmilitaresespanolas.com/cn-235-ejercito-del-aire/",
+      "https://www.wikiwand.com/es/CASA_CN-235",
+      "http://www.ejercitodelaire.mde.es/EA/ejercitodelaire/es/organizacion/unidades/unidad/Centro-Cartografico-y-Fotografico-CECAF/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/cn235t19a.webp"
+  },
+  {
+    "id": "cn235tr19a",
+    "name": "CASA CN-235-10M (TR.19A)",
+    "role": "Fotogrametría y cartografía",
+    "type": "reconocimiento",
+    "badge": "historic",
+    "status": "Retirado en 2022",
+    "service": "2008–2022",
+    "unit": "403 Escuadrón, CECAF (Cuatro Vientos)",
+    "totalReceived": 2,
+    "description": "Los dos CN-235-10M VIP convertidos en aviones de aerofotografía para el Centro Cartográfico y Fotográfico (CECAF), con el indicativo del 403 Escuadrón. Hacían fotogrametría y cartografía para las Fuerzas Armadas. El TR19A-01 voló por última vez el 28 de julio de 2022.",
+    "specsNote": "Célula del CN-235 serie 10 con equipo fotográfico.",
+    "specs": {
+      "Envergadura": "25,81 m",
+      "Motores": "2 × General Electric CT7-7A",
+      "Equipo": "Cámaras de fotogrametría"
+    },
+    "sources": [
+      "https://aeronavesmilitaresespanolas.com/cn-235-ejercito-del-aire/",
+      "https://www.wikiwand.com/es/CASA_CN-235",
+      "http://www.ejercitodelaire.mde.es/EA/ejercitodelaire/es/organizacion/unidades/unidad/Centro-Cartografico-y-Fotografico-CECAF/"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/cn235tr19a.webp"
+  },
+  {
+    "id": "a330t24",
+    "name": "Airbus A330-200 (T.24)",
+    "role": "Transporte estratégico",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Convertidos a A330 MRTT (TK.24)",
+    "service": "2021–2026",
+    "unit": "45 Grupo · Ala 45 (Torrejón)",
+    "totalReceived": 3,
+    "description": "Los tres A330-200 que Defensa compró a Iberia empezaron volando como transportes sin convertir, con la designación T.24, para recuperar cuanto antes la capacidad de transporte estratégico. El primero se recibió en noviembre de 2021 y el 16 de diciembre hizo su primer vuelo oficial. Después fueron pasando por Getafe para su conversión a cisterna; el último T.24, que había sido el primero en llegar, se entregó como TK.24-01 el 20 de octubre de 2026.",
+    "specsNote": "Datos del A330-200 sin convertir.",
+    "specs": {
+      "Longitud": "58,82 m",
+      "Envergadura": "60,30 m",
+      "Altura": "17,39 m",
+      "Motores": "2 × Rolls-Royce Trent 772B"
+    },
+    "sources": [
+      "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/defensa/Paginas/2022/250222-airbus_a330.aspx",
+      "https://www.defensa.com/espana/ejercito-aire-espanol-incorporara-primer-a330-destinado-vuelo",
+      "https://www.autonocion.com/a330-mrtt-getafe-avion-cisterna-ejercito-del-aire/",
+      "https://scramble.nl/military-news/first-eda-airbus-a330"
+    ],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/a330t24.webp"
+  }
+],
+    "onOrder": 0,
+    "fleet": 0,
+    "image": "img/c130h30.webp"
   }
 );
