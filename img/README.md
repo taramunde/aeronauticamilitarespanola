@@ -106,7 +106,7 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `deperdussin-gnome-80-cv-le-rhone.webp` | Deperdussin Gnôme 80 CV (Le Rhône 80 CV en títulos de 1919) | — |
 | `pujol-vendome.webp` | Pujol Vendôme | — |
 | `caquotb.webp` | Globo cometa Caquot tipo B | — |
-| `airco-dh-4-rolls.webp` | Airco DH.4 Rolls | — |
+| `airco-dh-4-rolls.webp` | Airco DH.4 Rolls | ✅ |
 | `breguet-xiv-b-2.webp` | Breguet XIV B.2 | — |
 | `farman-f-50.webp` | Farman F.50 | — |
 | `airco-dh-9-hispano.webp` | Airco DH.9 Hispano | — |
@@ -539,14 +539,6 @@ Descarga la foto, guárdala con el nombre indicado y súbela aquí. Revisa la li
 - Licencia: Dominio público según Wikimedia Commons (IWM Non Commercial Licence; Crown Copyright expirado)
 - Ejemplar español: no
 - Nota: IMAGEN GENÉRICA declarada: Caquot británico en Boyelles, 3-2-1918, atacado por un avión enemigo. No es un ejemplar español; se usa por no haberse localizado foto libre identificada del tipo B en España (las fotos Goñi de Guadalajara son Caquot D o Caquot sin tipo precisado). Miniatura verificada en la página de origen; conviene sustituir por el archivo completo de Commons al publicar.
-
-### `airco-dh-4-rolls.webp` — Airco DH.4 Rolls
-
-- Página de origen: https://www.defensa.com/ayer-noticia/la-hispano-aviacion
-- Autor / crédito: —
-- Licencia: —
-- Ejemplar español: no consta
-- Nota: Sin imagen libre verificada localizada en esta pasada; página de archivo/referencia en url_pagina_origen. No usar foto genérica como española de época.
 
 ### `breguet-xiv-b-2.webp` — Breguet XIV B.2
 
