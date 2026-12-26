@@ -37,6 +37,39 @@ const aircraftData = [
     }
   },
   {
+    "id": "eurofighterce16",
+    "name": "Eurofighter Typhoon biplaza (CE.16)",
+    "role": "Biplaza de entrenamiento y combate",
+    "type": "caza",
+    "branch": "Aire",
+    "badge": "active",
+    "status": "En servicio",
+    "service": "2003-actualidad",
+    "serviceShort": "2003-actualidad",
+    "unit": "Ala 11 (Morón) y Ala 14 (Los Llanos)",
+    "fleet": 13,
+    "fleetNote": "13 biplazas en servicio (14 recibidos menos 1 perdido en accidente en 2010); en 2019 el Ejército del Aire tenía 53 C.16 y 13 CE.16",
+    "onOrder": 0,
+    "totalReceived": 14,
+    "description": "Versión biplaza del Eurofighter Typhoon, con el instructor en la cabina trasera. España recibió 14 dentro de sus Tranches 1, 2 y 3, y el primer Eurofighter entregado al Ejército del Aire, en 2003, fue precisamente un biplaza. Se emplea para la conversión y el entrenamiento de los pilotos de C.16 en las alas de Morón y Albacete, sin perder la capacidad de combate. Los biplazas de los programas Halcón I (4) y Halcón II (4), de la Tranche 4, son otra subvariante y no se incluyen aquí.",
+    "specsNote": "Misma célula y motores que el C.16 monoplaza; se dan sus dimensiones. El fabricante no publica pesos propios del biplaza.",
+    "specs": {
+      "Tripulación": "2 (alumno e instructor)",
+      "Longitud": "15,96 m",
+      "Envergadura": "10,95 m",
+      "Altura": "5,28 m",
+      "Motores": "2 × Eurojet EJ200 (90 kN con poscombustión)",
+      "Velocidad máxima": "Mach 2,0"
+    },
+    "sources": [
+      "https://www.airhistory.net/registration/CE-16-12",
+      "https://www.altair.com.pl/wiadomosci/pdf/34727",
+      "https://www.defensa.com/espana/firma-programa-halcon-2-dotara-25-aviones-combate-eurofighter",
+      "https://www.airbus.com/sites/default/files/2024-12/sp_press_release_halcon2_final.docx.pdf"
+    ],
+    "image": "img/eurofighterce16.webp"
+  },
+  {
     "id": "ef18a",
     "name": "McDonnell Douglas EF-18A Hornet (C.15)",
     "role": "Caza polivalente monoplaza",

@@ -1,0 +1,19 @@
+# Revisa el catálogo en cada subida a GitHub.
+# Si una designación (p. ej. un biplaza CE.xx) se menciona pero no tiene
+# ficha propia, la ejecución sale en rojo y GitHub avisa por correo.
+name: Revisar catálogo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  designaciones:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/revisar-designaciones.js
