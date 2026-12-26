@@ -1156,3 +1156,14 @@ nav.menu-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate
 @media (max-width: 768px) {
   .modal-facts { grid-template-columns: 1fr; }
 }
+
+/* ========== Ficha: que ningún texto largo ensanche la ficha ========== */
+.modal-body { grid-template-columns: minmax(0, 1fr); }
+.modal-body > *, .modal-info, .modal-info * { min-width: 0; }
+.modal-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.specs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.modal-info, .modal-info dd, .modal-info dt, .specs-grid div { overflow-wrap: anywhere; }
+@media (max-width: 768px) {
+  .specs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.modal-stats > div:nth-child(3) { grid-column: 1 / -1; }
