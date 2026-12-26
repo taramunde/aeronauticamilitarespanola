@@ -29,7 +29,7 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `sm79.webp` | Savoia-Marchetti SM.79 (B.3) | ✅ |
 | `buchon.webp` | Hispano HA-1112-M1L «Buchón» (C.4K) | ✅ |
 | `supersaeta.webp` | Hispano HA-220 Super Saeta (A.10) | — |
-| `f4c.webp` | McDonnell Douglas F-4C Phantom II (C.12) | — |
+| `f4c.webp` | McDonnell Douglas F-4C Phantom II (C.12) | ✅ |
 | `miragef1.webp` | Dassault Mirage F1 (C.14) | — |
 | `rf4c.webp` | McDonnell Douglas RF-4C Phantom II (CR.12) | — |
 | `p3orion.webp` | Lockheed P-3 Orion (P.3) | — |
