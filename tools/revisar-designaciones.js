@@ -23,6 +23,8 @@ const IGNORAR = {
   'B.21': 'errata de B.2I que la ficha del CASA 2.111B cita a propósito',
   'T.24': 'designación provisional de los A330 antes de su conversión a TK.24',
   'AE.10': 'designación del Hürjet sin confirmar oficialmente (solo vista en una maqueta)',
+  'B.7': 'nombre anterior del CASA 2.111A, que pasó a B.2H en 1951',
+  'BR.21': 'errata de BR.2I que la ficha del CASA 2.111D-1 cita a propósito',
 };
 
 const raiz = path.join(__dirname, '..');
@@ -73,9 +75,6 @@ function textos(valor, clave = '') {
 const delNombre = (nombre) =>
   [...String(nombre).matchAll(/\(([^)]*)\)/g)].flatMap((m) => designaciones(m[1]));
 const conFicha = new Set(datos.flatMap((a) => delNombre(a.name || '')));
-// Familias (número de la designación): 16 para C.16 y CE.16, 14 para C.14…
-const numero = (d) => d.split('.')[1].replace(/[A-Z]$/, '');
-const familias = new Set([...conFicha].map(numero));
 // Cubierta si hay ficha con esa designación o con una más concreta
 // (CE.14 queda cubierta por CE.14A).
 const cubierta = (d) => [...conFicha].some((c) => c === d || (c.startsWith(d) && /^[A-Z]$/.test(c.slice(d.length))));
@@ -85,9 +84,6 @@ for (const a of datos) {
   if (a.lote && LOTES_ANTIGUOS.test(a.lote)) continue;
   const vistas = new Set(textos(a).flatMap(designaciones));
   for (const d of vistas) {
-    // Solo variantes de una familia que ya tiene ficha (p. ej. CE.16 si
-    // existe C.16): es justo el caso del biplaza que faltaba.
-    if (!familias.has(numero(d))) continue;
     if (cubierta(d) || IGNORAR[d]) continue;
     if (!faltan.has(d)) faltan.set(d, []);
     faltan.get(d).push(a.name || a.id);
