@@ -33,6 +33,234 @@ aircraftData.push(
     }
   },
   {
+    "id": "casa2111a",
+    "name": "CASA 2.111A (B.2H)",
+    "role": "Bombardero medio (motor Jumo)",
+    "type": "bombardero",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1948-años 50",
+    "serviceShort": "1948-años 50",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Primera versión de serie del CASA 2.111: el Heinkel He 111H-16 construido bajo licencia en Tablada con motores alemanes Junkers Jumo 211F-2. Voló por primera vez el 23 de mayo de 1945 y en abril de 1948 se entregaron los diez primeros al Ejército del Aire; a principios de 1950 se habían montado unos cincuenta. Se designó primero B.7 y desde febrero de 1951 B.2H. En marzo de 1956 se destacaron B.2H a Canarias para reconocimiento sobre Marruecos y el Sáhara. La falta de motores y repuestos alemanes llevó desde 1957 a remotorizar la flota con Merlin (2.111B, B.2I).",
+    "specsNote": "Misma célula que el resto de CASA 2.111 (He 111H-16); las fuentes no dan prestaciones propias de esta subvariante.",
+    "specs": {
+      "Tripulación": "5",
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Junkers Jumo 211F-2"
+    },
+    "discrepancies": [
+      "De 130 aviones fabricados con Jumo, 117 llegaron a recibir motor alemán (archivoaereo y Wikipedia); no hay cifra separada de cuántos fueron 2.111A bombarderos frente a otras subvariantes Jumo."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111c",
+    "name": "CASA 2.111C (B.2HR)",
+    "role": "Reconocimiento fotográfico (motor Jumo)",
+    "type": "reconocimiento",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1951-años 50",
+    "serviceShort": "1951-años 50",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Versión de reconocimiento del CASA 2.111 con motores Jumo, presentada en septiembre de 1951 con la designación B.2HR. Llevaba cámaras fotográficas en la bodega de bombas y no tenía armamento.",
+    "specsNote": "Misma célula que el resto de CASA 2.111 (He 111H-16); las fuentes no dan prestaciones propias de esta subvariante.",
+    "specs": {
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Junkers Jumo 211F-2"
+    },
+    "discrepancies": [
+      "archivoaereo la describe como ejemplar único de su tipo; Wikipedia la trata como variante de reconocimiento sin dar cifras."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111t",
+    "name": "CASA 2.111T (T.8)",
+    "role": "Transporte (motor Jumo)",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1950-años 50",
+    "serviceShort": "1950-años 50",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Versión de transporte del CASA 2.111, en servicio desde diciembre de 1950 con la designación T.8. Se le quitaron el armamento y la góndola ventral, y llevaba una puerta lateral en el costado izquierdo y asientos para seis pasajeros.",
+    "specsNote": "Misma célula que el resto de CASA 2.111 (He 111H-16); las fuentes no dan prestaciones propias de esta subvariante.",
+    "specs": {
+      "Pasajeros": "6",
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Junkers Jumo 211F-2",
+      "Armamento": "ninguno"
+    },
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111e",
+    "name": "CASA 2.111E (T.8)",
+    "role": "Entrenador de doble mando (motor Jumo)",
+    "type": "entrenamiento",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1952-años 50",
+    "serviceShort": "1952-años 50",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Entrenador de doble mando derivado del CASA 2.111, en servicio desde marzo de 1952 y designado también T.8, como el transporte. En julio de 1951 uno de ellos sirvió para probar la instalación de un motor Rolls-Royce Merlin 500-29, origen de la posterior remotorización de toda la flota.",
+    "specsNote": "Misma célula que el resto de CASA 2.111 (He 111H-16); las fuentes no dan prestaciones propias de esta subvariante.",
+    "specs": {
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Junkers Jumo 211F-2"
+    },
+    "discrepancies": [
+      "Las fuentes no coinciden en las letras: archivoaereo llama 2.111E al entrenador de doble mando y 2.111F a una conversión SAR (T.8D); Wikipedia llama 2.111E al transporte y 2.111F al entrenador de doble mando. Se sigue archivoaereo, que da las designaciones españolas."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111t8b",
+    "name": "CASA 2.111 (T.8B)",
+    "role": "Transporte y entrenamiento (motor Merlin)",
+    "type": "transporte",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1956-1974",
+    "serviceShort": "1956-1974",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Transportes y entrenadores CASA 2.111 modernizados con motores Rolls-Royce Merlin entre 1956 y 1959: nueve entrenadores y nueve transportes, con la designación T.8B. El último vuelo del CASA 2.111 en el Ejército del Aire, el 27 de febrero de 1974, lo hizo un T.8B (el T.8B-97).",
+    "specsNote": "Misma célula que el resto de CASA 2.111; motores Merlin como el 2.111B. Las fuentes no dan prestaciones propias del T.8B.",
+    "specs": {
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Rolls-Royce Merlin 500-29"
+    },
+    "discrepancies": [
+      "Wikipedia cita un 2.111T8 de nueve pasajeros con motores Merlin sin dar la designación T.8B; archivoaereo da 9 entrenadores y 9 transportes modernizados en 1956-1959."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111d",
+    "name": "CASA 2.111D (cartográfico)",
+    "role": "Fotografía aérea y cartografía (motor Merlin)",
+    "type": "reconocimiento",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1955-1975",
+    "serviceShort": "1955-1975",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Versión desarmada del CASA 2.111 para fotografía aérea y cartografía, en servicio desde 1955. Un ejemplar cartográfico con motores Merlin, matriculado B.2I-27, fue el último CASA 2.111 en volar en Canarias, hasta el 21 de enero de 1975.",
+    "specsNote": "Misma célula que el resto de CASA 2.111; las fuentes no dan prestaciones propias de esta subvariante.",
+    "specs": {
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Rolls-Royce Merlin 500-29",
+      "Armamento": "ninguno"
+    },
+    "discrepancies": [
+      "Los aviones cartográficos llevaban matrícula B.2I aunque no eran bombarderos; no consta una designación propia."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111d1",
+    "name": "CASA 2.111D-1 (BR.2I)",
+    "role": "Explorador-bombardero (motor Merlin)",
+    "type": "reconocimiento",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1957-años 60",
+    "serviceShort": "1957-años 60",
+    "fleet": 0,
+    "onOrder": 0,
+    "unit": "Grupo 29 (Gando)",
+    "description": "Explorador-bombardero con motores Merlin y la designación BR.2I. Llevaba equipo fotográfico en lugar de la casete izquierda de bombas y un cañón MG FF de 20 mm en la torreta del morro, que montaron 14 aviones de serie. Combatió en la guerra de Ifni-Sáhara desde Gando: en mayo de 1957 llegaron seis, un mes después otros seis, y el Grupo 29 llegó a reunir 24.",
+    "specsNote": "Misma célula que el resto de CASA 2.111; motores Merlin como el 2.111B. Las fuentes no dan prestaciones propias del BR.2I.",
+    "specs": {
+      "Tripulación": "5",
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m",
+      "Motores": "2 × Rolls-Royce Merlin 500-29",
+      "Armamento": "1 × cañón MG FF de 20 mm en el morro; carga de bombas reducida"
+    },
+    "discrepancies": [
+      "archivoaereo escribe BR.21, igual que B.21 por B.2I: se sigue BR.2I, como en la ficha del 2.111B.",
+      "Los 24 del Grupo 29 en Gando pueden incluir bombarderos B.2I además de BR.2I; la fuente no lo separa."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
+    "id": "casa2111f",
+    "name": "CASA 2.111F (T.8D)",
+    "role": "Búsqueda y salvamento (SAR)",
+    "type": "patrulla",
+    "badge": "historic",
+    "status": "Histórico",
+    "service": "1960",
+    "serviceShort": "1960",
+    "fleet": 0,
+    "onOrder": 0,
+    "description": "Conversión de un bombardero CASA 2.111 para búsqueda y salvamento (SAR), hecha en 1960 con la designación T.8D. Fue un ejemplar único.",
+    "specsNote": "Misma célula que el resto de CASA 2.111; las fuentes no dan prestaciones propias de esta conversión.",
+    "specs": {
+      "Envergadura": "22,5 m",
+      "Longitud": "16,4 m",
+      "Altura": "3,9 m"
+    },
+    "discrepancies": [
+      "Wikipedia llama 2.111F al entrenador de doble mando; archivoaereo, a esta conversión SAR (T.8D). Se sigue archivoaereo."
+    ],
+    "sources": [
+      "https://wp.archivoaereo.com/casa-2-111/",
+      "https://en.wikipedia.org/wiki/CASA_2.111"
+    ],
+    "image": "img/casa2111.webp"
+  },
+  {
     id: "sm79",
     name: "Savoia-Marchetti SM.79 (B.3)",
     role: "Bombardero medio trimotor",
