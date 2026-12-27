@@ -9,6 +9,7 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | Archivo | Aeronave | Subida |
 |---|---|---|
 | `eurofighter.webp` | Eurofighter Typhoon (C.16) | ✅ |
+| `eurofighterce16.webp` | Eurofighter Typhoon biplaza (CE.16) | ✅ |
 | `ef18a.webp` | McDonnell Douglas EF-18A Hornet (C.15) | — |
 | `ef18b.webp` | McDonnell Douglas EF-18B Hornet (CE.15) | — |
 | `ef18aplus.webp` | McDonnell Douglas EF-18A+ Hornet (C.15) | — |
@@ -42,6 +43,14 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `s76.jpg` | Sikorsky S-76C (HE.24 / HD.24) | — |
 | `h175m.jpg` | Airbus H175M | — |
 | `casa2111.webp` | CASA 2.111B (B.2I) | ✅ |
+| `casa2111.webp` | CASA 2.111A (B.2H) | ✅ |
+| `casa2111.webp` | CASA 2.111C (B.2HR) | ✅ |
+| `casa2111.webp` | CASA 2.111T (T.8) | ✅ |
+| `casa2111.webp` | CASA 2.111E (T.8) | ✅ |
+| `casa2111.webp` | CASA 2.111 (T.8B) | ✅ |
+| `casa2111.webp` | CASA 2.111D (cartográfico) | ✅ |
+| `casa2111.webp` | CASA 2.111D-1 (BR.2I) | ✅ |
+| `casa2111.webp` | CASA 2.111F (T.8D) | ✅ |
 | `sm79.webp` | Savoia-Marchetti SM.79 (B.3) | ✅ |
 | `ha1109j1l.webp` | Hispano Aviación HA-1109-J1L | — |
 | `ha1112k1l.webp` | Hispano Aviación HA-1112-K1L «Tripala» (C.4J) | — |
