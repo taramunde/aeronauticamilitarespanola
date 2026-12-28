@@ -15,8 +15,8 @@ Para que una foto aparezca, el nombre del archivo debe ser **exactamente** el de
 | `ef18aplus.webp` | McDonnell Douglas EF-18A+ Hornet (C.15) | — |
 | `ef18bplus.webp` | McDonnell Douglas EF-18B+ Hornet (CE.15) | — |
 | `ef18mhornet.webp` | McDonnell Douglas EF-18M Hornet (C.15M) | ✅ |
-| `ef18bm.webp` | McDonnell Douglas EF-18BM Hornet (CE.15M) | — |
-| `fa18aplus.webp` | McDonnell Douglas F/A-18A+ Hornet ex-US Navy (C.15) | — |
+| `ef18bm.webp` | McDonnell Douglas EF-18BM Hornet (CE.15M) | ✅ |
+| `fa18aplus.webp` | McDonnell Douglas F/A-18A+ Hornet ex-US Navy (C.15) | ✅ |
 | `sf5a.webp` | CASA-Northrop SF-5A Freedom Fighter (C.9, después A.9) | — |
 | `srf5a.webp` | CASA-Northrop SRF-5A Freedom Fighter (CR.9, después AR.9) | — |
 | `sf5b.webp` | CASA-Northrop SF-5B Freedom Fighter (CE.9, después AE.9) | — |

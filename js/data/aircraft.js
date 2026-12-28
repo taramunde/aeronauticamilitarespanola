@@ -274,7 +274,8 @@ const aircraftData = [
       "https://keymilitary.com/article/spanish-stingers"
     ],
     "onOrder": 0,
-    "image": "img/ef18bm.webp"
+    "image": "img/ef18bm.webp",
+    "imageCredit": "Lieuwe Hofstra · Airfighters.com"
   },
   {
     "id": "fa18aplus",
