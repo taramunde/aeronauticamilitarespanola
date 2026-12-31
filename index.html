@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enciclopedia de la Aeronáutica Militar Española (1911–2030+)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Cabecera principal -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <!-- Escarapela aeronáutica española -->
+        <svg class="roundel" viewBox="0 0 64 64" width="42" height="42" aria-label="Escarapela Aeronáutica Española">
+          <circle cx="32" cy="32" r="30" fill="#AA151B" />
+          <circle cx="32" cy="32" r="20" fill="#F1BF00" />
+          <circle cx="32" cy="32" r="10" fill="#AA151B" />
+          <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+        </svg>
+        <div>
+          <h1>AERONÁUTICA MILITAR ESPAÑOLA</h1>
+          <p class="subtitle">Archivo Histórico y Técnico Exhaustivo · 1911–2030+ · Servicio y Evaluaciones</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btnToggleMediaMode" class="btn btn-ghost" title="Alternar todas las tarjetas entre Foto Real y Blueprint SVG">
+          <span class="mono">VISTA:</span> <strong id="globalMediaLabel">FOTO REAL</strong>
+        </button>
+        <button id="btnPhotosJson" class="btn btn-ghost" title="Exportar o importar tus imágenes personalizadas en JSON">
+          📷 Fotos JSON
+        </button>
+        <button id="btnOpenComparator" class="btn btn-accent">
+          ⚖️ Comparador <span id="compareBadge" class="badge-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de Décadas -->
+  <nav class="decades-bar" aria-label="Filtro por décadas">
+    <div class="decades-inner" id="decadesBar"></div>
+  </nav>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+    <!-- Contexto histórico de la década seleccionada -->
+    <section id="decadeContext" class="decade-context hidden"></section>
+
+    <!-- Panel de búsqueda y filtros -->
+    <section class="controls-panel">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar por modelo, designación (C.15, HE.24...), fabricante, base aérea, variante o concurso (FACA, Halcón)..."
+            autocomplete="off"
+          />
+          <button id="btnClearSearch" class="clear-btn hidden" aria-label="Limpiar búsqueda">✕</button>
+        </div>
+
+        <div class="view-switcher" role="tablist" aria-label="Modo de visualización">
+          <button class="view-btn active" data-view="cards" title="Vista de tarjetas">▦ Tarjetas</button>
+          <button class="view-btn" data-view="table" title="Vista de catálogo en tabla">☰ Catálogo</button>
+          <button class="view-btn" data-view="timeline" title="Línea temporal">◷ Cronología</button>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <div class="filter-group">
+          <label for="filterBranch">Rama</label>
+          <select id="filterBranch">
+            <option value="ALL">Todas las ramas</option>
+            <option value="EA">Ejército del Aire y del Espacio (EA)</option>
+            <option value="ARMADA">Armada Española (FLOAN)</option>
+            <option value="ET">Ejército de Tierra (FAMET)</option>
+            <option value="GC">Guardia Civil (SAER)</option>
+            <option value="PIONEROS">Pioneros / Aeronáutica 1911–1939</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterStatus">Situación</label>
+          <select id="filterStatus">
+            <option value="ALL">Todas (Servicio + Evaluadas)</option>
+            <option value="servicio">En servicio / Histórico en servicio</option>
+            <option value="activo">Solo actualmente en servicio</option>
+            <option value="retirado">Solo retiradas</option>
+            <option value="futuro">Futuras / En incorporación</option>
+            <option value="evaluado">Evaluadas / No escogidas</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterCategory">Categoría</label>
+          <select id="filterCategory">
+            <option value="ALL">Todas las categorías</option>
+            <option value="caza">Caza y Combate</option>
+            <option value="ataque">Ataque y Apoyo</option>
+            <option value="bombardero">Bombardero</option>
+            <option value="entrenador">Entrenador</option>
+            <option value="transporte">Transporte / Cisterna</option>
+            <option value="patrulla">Patrulla Marítima / SAR / MPA</option>
+            <option value="helicoptero">Helicóptero</option>
+            <option value="reconocimiento">Reconocimiento / Enlace</option>
+            <option value="uav">UAV / RPAS</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sortBy">Ordenar por</label>
+          <select id="sortBy">
+            <option value="yearAsc">Año (más antiguo primero)</option>
+            <option value="yearDesc">Año (más reciente primero)</option>
+            <option value="nameAsc">Nombre (A–Z)</option>
+            <option value="speedDesc">Velocidad máxima (mayor)</option>
+          </select>
+        </div>
+
+        <button id="btnResetFilters" class="btn btn-ghost btn-sm">Reiniciar filtros</button>
+      </div>
+
+      <!-- KPIs en vivo -->
+      <div class="stats-bar" id="statsBar"></div>
+    </section>
+
+    <!-- Área de resultados -->
+    <section id="resultsArea" class="results-area"></section>
+  </main>
+
+  <!-- Modal de Ficha Técnica Completa -->
+  <div id="detailModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal="detailModal"></div>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges" id="modalBadges"></div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalSubtitle" class="modal-subtitle"></p>
+        </div>
+        <button class="icon-close" data-close-modal="detailModal" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-hero">
+          <div class="modal-visual-wrap" id="modalVisual"></div>
+          <div class="modal-visual-toolbar">
+            <div class="segmented">
+              <button class="seg-btn active" id="btnModalShowPhoto">Fotografía real</button>
+              <button class="seg-btn" id="btnModalShowBlueprint">Plano Técnico SVG</button>
+            </div>
+            <div class="visual-actions">
+              <button class="btn btn-ghost btn-sm" id="btnCustomImage">📷 Añadir / Cambiar imagen</button>
+              <button class="btn btn-accent btn-sm" id="btnModalCompare">⚖️ Añadir al comparador</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs de la ficha -->
+        <div class="modal-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="overview">Historia y Vinculación</button>
+          <button class="tab-btn" data-tab="specs">Especificaciones Técnicas (5 bloques)</button>
+          <button class="tab-btn" data-tab="variants">Variantes y Bases</button>
+          <button class="tab-btn hidden" data-tab="evaluation" id="tabEvaluationBtn">Expediente de Evaluación</button>
+        </div>
+
+        <div id="tabContent" class="tab-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal del Comparador Técnico -->
+  <div id="comparatorModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="comparatorModal"></div>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <div>
+          <h2>Comparador Técnico y Concursos Históricos</h2>
+          <p class="modal-subtitle">Enfrenta hasta 3 aeronaves lado a lado o carga un concurso histórico real</p>
+        </div>
+        <button class="icon-close" data-close-modal="comparatorModal" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="presets-bar" id="contestPresets"></div>
+        <div class="compare-controls">
+          <select id="compareAddSelect"></select>
+          <button id="btnCompareAdd" class="btn btn-accent btn-sm">+ Añadir</button>
+          <button id="btnCompareClear" class="btn btn-ghost btn-sm">Vaciar comparador</button>
+        </div>
+        <div id="comparatorContent" class="comparator-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Gestor de Imagen Personalizada -->
+  <div id="imageModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="imageModal"></div>
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <h2 id="imageModalTitle">Añadir / Cambiar imagen</h2>
+          <p class="modal-subtitle">Guarda una URL o sube una foto local (se almacena en tu navegador)</p>
+        </div>
+        <button class="icon-close" data-close-modal="imageModal" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-stack">
+          <label class="field-label" for="customImageUrl">Pegar URL directa de imagen (HTTPS)</label>
+          <input type="url" id="customImageUrl" class="text-input" placeholder="https://upload.wikimedia.org/..." />
+
+          <div class="divider-text">o sube un archivo desde tu equipo</div>
+
+          <label class="field-label" for="customImageFile">Subir imagen (JPG, PNG, WEBP — se optimiza automáticamente)</label>
+          <input type="file" id="customImageFile" accept="image/*" class="file-input" />
+
+          <div id="customImagePreview" class="image-preview hidden"></div>
+
+          <div class="modal-footer-actions">
+            <button id="btnDeleteCustomImage" class="btn btn-danger btn-sm">Restaurar imagen automática</button>
+            <button id="btnSaveCustomImage" class="btn btn-accent">Guardar imagen</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Exportar / Importar JSON de Imágenes -->
+  <div id="jsonModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="jsonModal"></div>
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <h2>Colección de Imágenes (JSON)</h2>
+          <p class="modal-subtitle">Exporta o importa tus imágenes personalizadas para no perderlas al cambiar de equipo</p>
+        </div>
+        <button class="icon-close" data-close-modal="jsonModal" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-stack">
+          <p class="muted-note" id="jsonStatsNote"></p>
+          <div class="json-actions-row">
+            <button id="btnExportImagesJson" class="btn btn-accent">⬇ Exportar fotos.json</button>
+            <label class="btn btn-ghost" for="importImagesJsonInput">⬆ Importar fotos.json</label>
+            <input type="file" id="importImagesJsonInput" accept="application/json" class="hidden" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Enciclopedia de la Aeronáutica Militar Española (1911–2030+) · Proyecto modular HTML/CSS/JS listo para GitHub Pages</p>
+  </footer>
+
+  <!-- Carga modular de datos (funciona tanto en local file:// como en GitHub Pages) -->
+  <script src="js/data/decadas.js"></script>
+  <script src="js/data/concursos.js"></script>
+  <script src="js/data/aeronaves-1910-1940.js"></script>
+  <script src="js/data/aeronaves-1950-1970.js"></script>
+  <script src="js/data/aeronaves-1980-2000.js"></script>
+  <script src="js/data/aeronaves-2010-2030.js"></script>
+
+  <!-- Módulos de lógica -->
+  <script src="js/blueprints.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/comparator.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
